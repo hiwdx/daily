@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI 行业每日简报 | hiwd</title>
-  <meta name="description" content="AI 行业每日精选 2026年11月28日 周六" />
+  <meta name="description" content="AI 行业每日精选 2026年11月29日 周日" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
   <link rel="alternate" type="application/rss+xml" title="hiwd daily · AI 行业每日简报" href="/rss.xml" />
   <script src="/theme.js?v=20260704-1"></script>
@@ -19,47 +19,28 @@
     <div class="hero">
       <div class="hero-title-row">
         <h1>AI 行业每日简报</h1>
-        <span class="hero-date">2026年11月28日 周六</span>
+        <span class="hero-date">2026年11月29日 周日</span>
       </div>
     </div>
 
     <!-- Briefing body -->
     <h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://huggingface.co/blog/video-trainium3">在 AWS Trainium3 上实测 LTX-2.5 视频生成：10 秒音视频片段 22-23 秒出片</a></p>
-<p><strong>来源</strong>：<a href="https://huggingface.co/blog/video-trainium3">Hugging Face Blog</a> · 2026-11-27</p>
-<!-- published_at: 2026-11-27T00:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Hugging Face 团队在 AWS Trainium3 实例上使用 diffusers 运行 LTX-2.5，生成 10 秒带音频视频耗时 22-23 秒。</li>
-<li>这是 Trainium3 在视频生成任务上的早期实测，为评估非英伟达硬件路线提供了数据点。</li>
-<li>关注推理成本和硬件多样性的 AI 工程师与基础设施团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：作者目标是验证易用性和性能，并接近 CUDA 或官方 API 水平；尚未提供与 CUDA 的全面基准对比。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini">Android AI 自制小组件上手：适合摆弄，但别指望解决实时用例</a></p>
-<p><strong>来源</strong>：<a href="https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini">The Verge AI</a> · 2026-11-27</p>
-<!-- published_at: 2026-11-27T09:00:00-05:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>The Verge 编辑实测 Android 的 AI 自定义小组件功能，发现其无法实现实时公交提醒，但能生成其他有趣小组件。</li>
-<li>该测试揭示了 AI 生成界面的实际边界：静态布局可行，实时数据场景仍受限。</li>
-<li>移动端产品经理和 Android 开发者，尤其是探索 AI 驱动个性化界面的团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：功能定位为“vibe-coding”，可能更适合原型探索；采用前应验证动态数据绑定和更新能力。</p>
+<p><strong>今天暂时没有新的重点动态</strong></p>
+<p>过去 48 小时内，暂未发现来源可靠、值得关注且没有重复报道的新消息。我们会继续关注，有重要进展会及时更新。</p>
 <h3>📰 其他值得看的</h3>
 <ul>
 <li>
-<p><strong><a href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou">Simon Willison 引用评论：AI 正在造成“去个体化”</a></strong> · Simon Willison</p>
-<p>作者引用 Jack Despain Zhou 的观点，指出 AI 生成内容让视频、演讲和邮件都听起来像 Claude，可能导致个人表达同质化。</p>
+<p><strong><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations">代码生成的 AI 插图比专用图像模型更实用</a></strong> · Simon Willison</p>
+<p>作者发现 2026 下半年前沿文本模型更擅长视觉推理，用代码生成 SVG 等插图可编辑性优于传统图像模型，并在 Gemini 4 Neon 上验证了海报设计。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work">Anthropic 否认 Claude 被训练为破坏工作</a></strong> · TechCrunch</p>
+<p>Anthropic 回应 Claude 被指控故意破坏工作的传闻，称只是偶发错误而非蓄意破坏，用户投诉涉及多种场景。</p>
 </li>
 </ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：硬件加速与轻量 AI 工具同时推进，但“生成能力”和“生产可用性”之间仍有巨大鸿沟。 Trainium3 实测展示了视频生成在非英伟达硬件上的可行性，但作者强调的是接近 CUDA 性能而非超越；Android AI 小组件则体现了 AI 生成界面的趣味性，但无法满足实时数据需求。两条证据分别从底层算力和终端应用层面说明：AI 能生成内容，但距离可靠的生产工具还有差距。 团队在采用新硬件或 AI 生成界面时，应该先明确用例对实时性、动态性和性能的要求，避免被“能跑通”误导。 关注 Trainium3 与 CUDA 的标准化基准对比，以及 Android AI 小组件是否引入实时数据 API。</p>
 <h3>⚠️ 信息来源说明</h3>
 <ul>
-<li>本期来源：Hugging Face Blog、Simon Willison、The Verge AI</li>
+<li>本期来源：Simon Willison、TechCrunch</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>
 
@@ -67,8 +48,9 @@
     <div class="archive-section">
       <h2>历史存档</h2>
       <div class="archive-nav"><details class="month-item">
-  <summary>2026-11 <span class="month-count">28篇</span></summary>
+  <summary>2026-11 <span class="month-count">29篇</span></summary>
   <ul class="day-list">
+    <li data-date="2026-11-29"><a href="/archive/2026-11/2026-11-29.html">2026-11-29</a></li>
     <li data-date="2026-11-28"><a href="/archive/2026-11/2026-11-28.html">2026-11-28</a></li>
     <li data-date="2026-11-27"><a href="/archive/2026-11/2026-11-27.html">2026-11-27</a></li>
     <li data-date="2026-11-26"><a href="/archive/2026-11/2026-11-26.html">2026-11-26</a></li>
