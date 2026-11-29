@@ -7,8 +7,29 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 05:45:08 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:46:44 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-11-30</title>
+      <link>https://daily.hiwd.com/archive/2026-11/2026-11-30.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>今天暂时没有新的重点动态</strong></p>
+<p>过去 48 小时内，暂未发现来源可靠、值得关注且没有重复报道的新消息。我们会继续关注，有重要进展会及时更新。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates">滥用 AI 秘密录制约会并生成评估报告</a></strong> · TechCrunch</p>
+<p>一名基金经理用 Granola 应用秘密录下约会对话，再将转录上传至 Claude 生成“约会情报报告”，文章提醒此类用途涉及严重隐私和伦理风险。</p>
+</li>
+</ul>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：TechCrunch</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-11-29</title>
       <link>https://daily.hiwd.com/archive/2026-11/2026-11-29.html</link>
@@ -851,31 +872,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Hugging Face Blog、OpenAI、Google AI Blog、NVIDIA Technical Blog、TechCrunch AI、TechCrunch、The Verge AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-16</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-16.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-16.html</guid>
-      <pubDate>Mon, 16 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>今天暂时没有新的重点动态</strong></p>
-<p>过去 48 小时内，暂未发现来源可靠、值得关注且没有重复报道的新消息。我们会继续关注，有重要进展会及时更新。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://simonwillison.net/2026/Nov/14/datasette-llm">datasette-llm 0.1a11 支持 OpenAI 兼容端点</a></strong> · Simon Willison</p>
-<p>该版本允许 Datasette 使用任何 OpenAI 兼容 API 的模型，可直接配置本地 LM Studio、Ollama 或 llama.cpp 模型，并通过 uvx 一行命令启动本地 Agent 服务。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it">AI 坟场：那些失败的项目和初创公司</a></strong> · TechCrunch</p>
-<p>列出了已关闭、转型或未达预期的 AI 项目和初创公司，显示约 42% 的 AI 项目被企业放弃，原因包括资金、竞争和需求不足。</p>
-</li>
-</ul>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Simon Willison、TechCrunch</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
