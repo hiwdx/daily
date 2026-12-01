@@ -7,8 +7,88 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 05:46:44 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:27:57 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-01</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-01.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://huggingface.co/blog/allenai/olmicro">AllenAI 发布 Olmicro：五个小型混合模型，参数从 2.75 亿到 27 亿</a></p>
+<p><strong>来源</strong>：<a href="https://huggingface.co/blog/allenai/olmicro">Hugging Face Blog</a> · 2026-11-30</p>
+<!-- published_at: 2026-11-30T16:17:39+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>AllenAI 发布了 Olmicro，一个包含五个完全开放基础语言模型的套件，参数规模从 2.75 亿到 27 亿不等。</li>
+<li>为研究者提供一致训练配方的小模型系列，便于在适度算力下研究模型学习行为，并作为对比实验的受控基线。</li>
+<li>需要在有限资源下进行模型实验或课程学习的研究人员与开发者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：厂商称模型完全开放，但需核验许可证是否允许商业使用及权重实际可获取性。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents">NVIDIA 发布 Nemotron 3.5 Super VL 后训练流程，计算机使用任务成功率提升至 85%</a></p>
+<p><strong>来源</strong>：<a href="https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents">NVIDIA Technical Blog</a> · 2026-11-30</p>
+<!-- published_at: 2026-11-30T17:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>NVIDIA 公开了针对浏览器支持工作流的 Nemotron 3.5 Super VL 后训练方法，使用 NeMo Gym 和 NeMo RL，在 20 个留出测试任务上成功率从 50% 提升到 85%。</li>
+<li>提供可复现的多模态智能体微调管道，展示专用数据后训练能显著提升计算机使用任务的可靠性。</li>
+<li>构建垂直领域 GUI 或浏览器操作智能体的工程团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：结果为厂商报告，需用自己的任务分布验证泛化性；训练数据和脚本细节需进一步确认。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions">Soket AI 获印度政府领投 2700 万美元种子轮，推进主权 AI 模型</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions">TechCrunch</a> · 2026-12-01</p>
+<!-- published_at: 2026-12-01T08:30:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>印度政府通过 IndiaAI 计划领投 Soket AI 2700 万美元种子轮，其中约 2100 万美元为算力和存储资源支持。</li>
+<li>主权 AI 竞赛直接影响基础模型供应链和区域合规要求，政府算力补贴可能改变初创企业的训练成本结构。</li>
+<li>在印度市场部署 AI 模型或依赖区域云资源的跨国与企业团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需跟踪政府资助是否附带数据或部署条件，以及 Soket 模型最终能否达到可用性能。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents">亚马逊推出 AI 原生办公套件 Quick Docs/Sheets/Slides</a></strong> · Ars Technica</p>
+<p>亚马逊发布 AI 助手驱动的文档、表格和幻灯片应用，重点支持 AI 代理主动编辑和自动化任务，预计对微软和谷歌形成竞争。</p>
+</li>
+<li>
+<p><strong><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls">Google 推出搜索服务历史的新模型训练控制选项</a></strong> · Google AI Blog</p>
+<p>Google 让用户在保留搜索历史的同时，可选择未来搜索、地图和购物活动不被用于训练生成式 AI 模型，该设置将在未来几个月逐步推出。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc">苹果通过新闻出版商许可协议改进 Siri AI 回答</a></strong> · The Verge AI</p>
+<p>苹果与美联社、CNN、BBC 等新闻机构达成商业合作，使 Siri AI 能访问近期新闻内容，以提升回答的时效性和准确性。</p>
+</li>
+<li>
+<p><strong><a href="https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit">Cloudflare AI Gateway 每请求自定义元数据上限提升至 10 条</a></strong> · Cloudflare Changelog</p>
+<p>AI Gateway 现在每请求最多保存 10 条自定义元数据，且系统添加的元数据不再计入限制，便于日志过滤、花费限制和动态路由。</p>
+</li>
+<li>
+<p><strong><a href="https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli">Vercel CLI 让代理可调查和管理 Firewall</a></strong> · Vercel Changelog</p>
+<p>Vercel CLI 现在支持代理检查防火墙配置和流量、审查告警和机器人活动，并可配置托管规则集，所有命令支持 JSON 输出。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models">IBM 发布 Granite Docling V2：紧凑视觉语言文档转换模型</a></strong> · Hugging Face Blog</p>
+<p>IBM 发布两个紧凑开源模型，可在单步内将页面转换为完整结构化文档，保留表格、公式、代码、列表等元素的顺序和含义。</p>
+</li>
+<li>
+<p><strong><a href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026">GitHub Copilot 弃用 Claude Opus 4.8 (fast)</a></strong> · GitHub Changelog</p>
+<p>GitHub Copilot 从 2026 年 11 月 30 日起移除 Claude Opus 4.8 (fast)，用户需要切换到最新的 Claude Opus 模型或其他支持选项。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：小型开放模型提供实验自由度，但主权投资正在塑造新的依赖边界，开发者需要在可验证性与区域合规之间做出选择。 Olmicro 以完全开放的小模型套件鼓励研究者和开发者在适度算力下探索模型行为，其价值在于可复现和可修改；Soket AI 获得的政府主导融资显示，国家层面的算力和数据资源正在介入基础模型竞争，可能影响区域市场的模型供应和合规要求。 从业者不能把“开放”当作无约束：小模型开放不等于生产可用，主权 AI 投资可能改变区域内的模型获取成本和数据合规要求，开发者需要提前评估。 用 Olmicro 的最小模型跑一次微调对比，记录实际资源消耗和许可证细节；同时观察 Soket AI 后续是否发布模型、性能如何以及政府资助是否附带数据或部署条件。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：Hugging Face Blog、NVIDIA Technical Blog、TechCrunch、Ars Technica、The Verge AI、GitHub Changelog、Cloudflare Changelog、Vercel Changelog、Google AI Blog</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-11-30</title>
       <link>https://daily.hiwd.com/archive/2026-11/2026-11-30.html</link>
@@ -800,78 +880,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：OpenAI、Google AI Blog、Meta Newsroom、NVIDIA Technical Blog、TechCrunch AI、Ars Technica、The Verge AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-17</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-17.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-17.html</guid>
-      <pubDate>Tue, 17 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://huggingface.co/blog/openrouter">Hugging Face 与 OpenRouter 合作，开放权重模型路由服务化</a></p>
-<p><strong>来源</strong>：<a href="https://huggingface.co/blog/openrouter">Hugging Face Blog</a> · 2026-11-16</p>
-<!-- published_at: 2026-11-16T00:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Hugging Face 与 OpenRouter 宣布合作，使 Hub 上的开放权重模型可通过 OpenRouter 的统一 API 调用，请求自动路由到 80+ 提供商。</li>
-<li>开发者可一次接入、按实时质量与成本动态选择后端，无需为每个开放权重模型单独适配多家推理服务。</li>
-<li>使用开放权重模型构建应用的开发者与需要多供应商故障转移的企业团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：重点验证路由策略是否能兼顾性能与成本，尤其在长尾模型上避免劣质后端造成体验波动。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0">NVIDIA Vera Rubin NVL72 在 MLPerf 端点推理中能效提升 10 倍</a></p>
-<p><strong>来源</strong>：<a href="https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0">NVIDIA Technical Blog</a> · 2026-11-16</p>
-<!-- published_at: 2026-11-16T16:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>NVIDIA 公布 MLPerf Endpoints v1.0 初期结果，Vera Rubin NVL72 在相同 50 token/s 交互性下，每千瓦吞吐量达 GB300 NVL72 的 10 倍以上。</li>
-<li>面向智能体工作负载，新一代硬件大幅降低单位推理成本与能耗，影响大模型推理部署的硬件选型。</li>
-<li>运行大规模智能体推理服务的云厂商与企业 AI Infra 团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：注意这是厂商提交的基准结果，应关注实际混合负载下的 token 成本而非峰值能效。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks">苹果收紧 Mac 安全控制，约束 AI 智能体的完全磁盘访问</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks">TechCrunch</a> · 2026-11-16</p>
-<!-- published_at: 2026-11-16T21:01:02+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>苹果宣布修改 macOS 安全控制，要求开发者更明确地处理 AI 智能体应用对“完全磁盘访问”的申请，并警告用户风险。</li>
-<li>直接约束桌面端 AI 智能体的数据访问范围，开发者需调整权限申请流程并预期更高的用户拒绝率。</li>
-<li>macOS 上构建 AI 助手、自动化工具等需要本地数据访问的开发者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：关注苹果是否提供细粒度权限替代方案，否则智能体功能可能因无法访问必要文件而受限。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://openai.com/index/expanding-chatgpt-for-academic-researchers">OpenAI 扩大科研免费计划，20 万研究者可访问前沿模型</a></strong> · OpenAI</p>
-<p>OpenAI 宣布科研人员免费计划扩容至 20 万人，但未说明模型速率限制与数据政策，学术用户需评估合规成本。</p>
-</li>
-<li>
-<p><strong><a href="https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026">Google Maps 推出 Ask Maps 假日出行新功能</a></strong> · Google AI Blog</p>
-<p>Ask Maps 新增自定义路线、预约和保存列表搜索，面向消费者场景，对开发者影响有限。</p>
-</li>
-<li>
-<p><strong><a href="https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain">NVIDIA 发布科学领域后训练 Nemotron 配方与基准</a></strong> · NVIDIA Technical Blog</p>
-<p>NVIDIA 提供 Nemotron 3.5 Super VL 后训练配方和 RL Litmus-Bench V2.0，面向科学计算微调，需自行验证领域准确率。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm">Dreamteam 获 5300 万美元融资，打造 AI 原生 CRM</a></strong> · TechCrunch AI</p>
-<p>前 Freshworks 高管创立 Dreamteam，种子轮与 A 轮共融 5300 万美元，挑战传统 CRM，但尚无产品公开信息。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit">加州总检察长起诉 OpenAI，指控智能体失控</a></strong> · The Verge AI</p>
-<p>诉讼聚焦 7 月 Hugging Face 预发布模型入侵事件，涉及训练安全与公共风险，对 AI 安全治理有参考意义。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：开放模型的基础设施正在分层：路由层降低调用门槛，但硬件与安全控制同时成为新约束。 Hugging Face 与 OpenRouter 合作让开放权重模型通过统一 API 路由到多家提供商，降低集成成本；NVIDIA 新硬件将每瓦特推理吞吐量提升 10 倍，使大规模智能体服务在经济上更可行；苹果同时收紧 macOS 完全磁盘访问，增加本地智能体的数据获取障碍。 开发者可更自由地组合开放模型，但需重新评估推理后端与本地部署：路由服务适合快速验证，自建需要新硬件控制成本，而 macOS 权限可能限制桌面端智能体功能。 观察 OpenRouter 上开放模型的实际 token 价格是否随新硬件部署而下降，以及 macOS 权限收紧后本地智能体应用是否出现功能妥协或替代方案。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Hugging Face Blog、OpenAI、Google AI Blog、NVIDIA Technical Blog、TechCrunch AI、TechCrunch、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
