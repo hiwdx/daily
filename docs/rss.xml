@@ -7,8 +7,76 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 03:41:33 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:17:40 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-03</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-03.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">OpenAI Dots 向 ChatGPT Plus、企业计划及欧洲全面开放，月费切入 20 美元档</a></p>
+<p><strong>来源</strong>：<a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">OpenAI</a> · 2026-12-02</p>
+<!-- published_at: 2026-12-02T00:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 宣布 Dots 从 Pro 扩展到 Plus、Business Standard/Premium，并默认在 Enterprise 启用，覆盖欧洲经济区、英国和瑞士。</li>
+<li>Dots 从高价 Pro 专属下放到主流 Plus 订阅，意味着持续任务型 AI 助手开始进入规模化分发阶段，成本门槛大幅降低。</li>
+<li>使用 ChatGPT Plus、Business 或 Enterprise 的开发者与业务用户，可用同一助手接管长期任务并联动已有对话上下文。</li>
+</ul>
+<p><strong>产品技术视角</strong>：厂商未披露扩展后的容量与限流变化；建议读者先用低风险重复任务验证 Dots 的持久执行与权限模型，再考虑嵌入业务流。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time">AWS 首次将 Anthropic Claude 引入本地部署，通过 AI Factories 托管基础设施</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time">TechCrunch</a> · 2026-12-02</p>
+<!-- published_at: 2026-12-02T14:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>TechCrunch 报道 AWS 将 Anthropic Claude 作为其全托管 AI Factories 基础设施的选项，使客户能首次在自己的数据中心运行该模型。</li>
+<li>高合规行业此前因数据驻留或安全要求无法使用 Claude，本地部署选项打通了金融、医疗、政府等受限场景的接入路径。</li>
+<li>需要将 Claude 能力放进自有数据中心的企业 AI 团队，以及依赖 AWS 托管服务的 Anthropic 客户。</li>
+</ul>
+<p><strong>产品技术视角</strong>：报道未说明本地版本的模型尺寸、推理延迟和计费方式；企业应核实与云端 API 的差异，避免将可用性承诺等同于生产性能。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://huggingface.co/blog/allenai/molmoweb2">MolmoWeb 2 开源视觉网页智能体：用强化学习处理长程浏览任务</a></p>
+<p><strong>来源</strong>：<a href="https://huggingface.co/blog/allenai/molmoweb2">Hugging Face Blog</a> · 2026-12-02</p>
+<!-- published_at: 2026-12-02T15:59:23+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Allen Institute 发布 MolmoWeb 2 系列视觉网页智能体，开源 4B 到 27B 模型权重与训练数据，覆盖长时浏览任务。</li>
+<li>开源权重和训练数据让开发者能针对特定网站或工作流微调，降低自研视觉智能体的数据采集与训练成本。</li>
+<li>需要构建网页自动化、数据抓取或 GUI 操作智能体的工程师，尤其是有自托管和合规需求的中小团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：项目文档未给出在通用网页任务上的绝对成功率对比；建议读者在自有目标网站上复现基准，并注意 27B 模型仍需要多卡推理。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up">Google 将 Preferred Sources 与 Follows 合并为 Favorites，增强发布者流量控制</a></strong> · TechCrunch AI</p>
+<p>Google 把 News/Discover 中的个性化发布者偏好统一为 Favorites，以应对搜索流量下滑。对依赖自然流量的内容团队，这减少了一个需要分别维护的设置入口，但尚未证明能恢复算法分发规模。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history">Google 推出独立于搜索历史的 AI 训练退出开关</a></strong> · The Verge AI</p>
+<p>新设置允许用户在不关闭搜索历史的前提下阻止 AI 模型使用其活动数据训练。此前政策要求停用整个搜索服务，影响范围被缩小，企业管理者在隐私合规沟通时需更新话术。</p>
+</li>
+<li>
+<p><strong><a href="https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx">NVIDIA 发布针对确定性低延迟推理的 Groq 3 LPX 参考架构</a></strong> · NVIDIA Technical Blog</p>
+<p>Groq 3 LPX 用编译时固定调度实现微秒级推理，展示于量子纠错解码。对需要可预测延迟的边缘或实时决策场景有参考价值，但当前公开材料侧重特定负载，通用性待验证。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual">EVA-Bench 扩展多语言评估，揭示英语基准之外的语音代理缺陷</a></strong> · Hugging Face Blog</p>
+<p>ServiceNow 将企业语音代理基准扩展到多语言，发现字母-数字混淆、性别不一致等英语中不出现的问题。多语言客服系统的团队可用其补充测试用例，避免仅凭英语分数选型。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：本期最关键的矛盾是：企业级 AI 正在同时向“更普及的持久助手”和“更封闭的本地部署”两个方向分化，而开发者需要警惕厂商把可用性宣传当作能力承诺。 OpenAI 将 Dots 下放到 20 美元档并全球默认启用，显著扩大主动助手的触达；AWS 则首次把 Anthropic Claude 带入本地数据中心，以满足高合规行业。一边降低门槛、一边收紧部署边界，两者都声称服务企业，但前者依赖云端托管，后者要求客户接受全托管硬件。 企业在选择智能体平台时，必须在成本、数据控制与功能完备性之间做显式权衡；不能同时要求最低价格、本地数据和最新模型能力。 观察未来 30 天是否有企业公开披露 Dots 或本地 Claude 的落地用例，以验证这些发布是否真正解决了任务持久性或合规部署问题。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：OpenAI、Hugging Face Blog、NVIDIA Technical Blog、TechCrunch AI、TechCrunch、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-02</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-02.html</link>
@@ -804,82 +872,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Google AI Blog、OpenAI、Hugging Face Blog、NVIDIA Technical Blog、TechCrunch、GitHub Changelog、Cloudflare Changelog、Vercel Changelog、The Verge AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-19</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-19.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-19.html</guid>
-      <pubDate>Thu, 19 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://huggingface.co/blog/rumble-2-flash">Hugging Face 开源 0.5B 多语言语音识别模型 Rumble-2-Flash</a></p>
-<p><strong>来源</strong>：<a href="https://huggingface.co/blog/rumble-2-flash">Hugging Face Blog</a> · 2026-11-18</p>
-<!-- published_at: 2026-11-18T00:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Hugging Face 以 Apache 2.0 许可证开源了 Rumble-2-Flash，一个 0.5B 参数的语音识别模型，支持 40+ 语言自动检测。</li>
-<li>小体积模型可在 Transformers 和 vLLM 原生运行，无须自定义代码，适合低资源环境下的语音识别部署。</li>
-<li>需要在边缘设备或资源受限环境部署多语言语音识别的开发者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：直接验证该模型与现有推理栈的兼容性，测试自动语言检测和输出控制选项在真实音频上的表现。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor">Snapchat 允许开发者使用 Claude Code、Cursor 等 AI 工具构建 AR Lens</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor">TechCrunch</a> · 2026-11-18</p>
-<!-- published_at: 2026-11-18T19:56:39+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Snapchat 宣布 Lens 创作者可以使用 Claude Code、Cursor、Codex 等 AI 编程助手构建 AR 效果。</li>
-<li>该变化使开发者能将现有 AI 编码工作流引入 Lens 创建，可能降低 AR 开发门槛。</li>
-<li>AR 滤镜创作者和依赖 Snapchat 平台进行社交营销的开发者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：评估 AI 助手生成的 Lens 代码在 Snapchat 平台上的实际兼容性和性能，注意平台审核限制。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://openai.com/index/inside-the-codex-sandbox">OpenAI 发布 Codex 沙箱使用说明，明确文件系统与网络限制执行机制</a></p>
-<p><strong>来源</strong>：<a href="https://openai.com/index/inside-the-codex-sandbox">OpenAI</a> · 2026-11-18</p>
-<!-- published_at: 2026-11-18T08:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>OpenAI 公开了 Codex 沙箱的内部机制，展示如何在 macOS、Linux 和 Windows 上强制执行用户设定的文件系统和网络权限。</li>
-<li>为使用 Codex 执行本地命令的开发者提供了安全边界参考，有助于降低误操作或恶意指令造成的风险。</li>
-<li>在本地或 CI 环境中集成 Codex 的企业和开发者，尤其是处理敏感数据的团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：验证沙箱在不同操作系统上的限制是否严格，并检查其对常用开发工具和性能的影响。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices">Google Gemini app 现可在低内存 Android 设备上使用</a></strong> · Google AI Blog</p>
-<p>Gemini app 登陆 Android (Go edition) 设备，数百万低内存手机用户可体验 AI 功能，但具体性能限制未详述。</p>
-</li>
-<li>
-<p><strong><a href="https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse">Meta 将加拿大零售巨头 Loblaw 引入 Muse 平台</a></strong> · Meta Newsroom</p>
-<p>Loblaw 成为首个接入 Muse 的加拿大零售商，用户可将购物目录连接至 Muse 管理日常任务，显示 Muse 向商业场景扩展。</p>
-</li>
-<li>
-<p><strong><a href="https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos">NVIDIA Cosmos 平台推出双提示构建物理 AI 数据集的蓝图</a></strong> · NVIDIA Technical Blog</p>
-<p>NVIDIA Cosmos Data Factory 提供五个云原生蓝图和六个可组合技能，用于物理 AI 数据的生成、增强和标注，面向世界模型开发者。</p>
-</li>
-<li>
-<p><strong><a href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin">RadixArk 发布 27B 模型 DaisyRose，终端基准性能翻倍</a></strong> · Hugging Face Blog</p>
-<p>DaisyRose-27B 基于 Qwen3.8-27B 训练，Terminal-Bench 4.1 pass@1 从 5.6% 提升到 12.0%，使用 144 H200 GPU 训练 18 天。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation">Payhawk 完成 2.8 亿美元 C 轮融资，估值 20 亿美元</a></strong> · TechCrunch</p>
-<p>英国支出管理平台 Payhawk 获高盛领投的 2.8 亿美元融资，将用于产品开发和市场扩张。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/tech/1036729/disney-star-wars-anzellans-animatronic-amazon-aws-cloud-ai">迪士尼用 AI 打造可互动的星球大战机器人</a></strong> · The Verge AI</p>
-<p>迪士尼的 Anzellans 机器人通过隐藏摄像头和麦克风与游客互动，利用 AWS 云 AI 实现个性化对话。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：AI 能力正加速渗透到低门槛开发与物理交互场景，但安全边界仍需借助厂商明确机制来建立信任。 Rumble-2-Flash 以极低参数实现多语言识别，Snapchat 开放 AI 编码助手接口降低 AR 创作门槛，而 OpenAI 公布 Codex 沙箱细节，为本地执行提供安全参考。 开发者可快速尝试小模型和 AI 辅助开发，但在涉及执行环境或平台内容时需要额外验证。 观察这些开放能力在真实项目中的错误率和安全事件报告。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Hugging Face Blog、Google AI Blog、Meta Newsroom、NVIDIA Technical Blog、OpenAI、TechCrunch、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
