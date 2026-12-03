@@ -7,8 +7,70 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 00:17:40 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:37:27 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-04</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-04.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-04.html</guid>
+      <pubDate>Fri, 04 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://huggingface.co/blog/allenai/molmo3">Molmo 3 发布：开放权重、数据与代码的 3D 理解视觉语言模型</a></p>
+<p><strong>来源</strong>：<a href="https://huggingface.co/blog/allenai/molmo3">Hugging Face Blog</a> · 2026-12-03</p>
+<!-- published_at: 2026-12-03T15:55:32+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>AI2 发布 Molmo 3 系列模型，开放权重、数据和代码，新增场景几何理解、3D 定位和空间/具身推理能力。</li>
+<li>首次将 3D 理解与定位能力集成到开放 VLM 家族中，为机器人、AR 等场景提供可复现基础模型。</li>
+<li>需要空间推理、3D 定位或具身智能的开发者与研究者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需验证 3D 能力在真实场景的泛化性，开放数据是否能支撑下游微调而不引入偏差。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates">Gemini API 支持对话中途更新系统指令与工具，缓存不失效</a></p>
+<p><strong>来源</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates">Google AI Blog</a> · 2026-12-03</p>
+<!-- published_at: 2026-12-03T18:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Gemini API 现允许在对话中途修改系统指令或工具，同时保持提示缓存有效。</li>
+<li>减少长对话中指令更新带来的延迟和成本，简化动态代理的状态管理。</li>
+<li>构建长时运行智能体、需要动态调整行为的开发者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：缓存保留机制可能影响上下文一致性，需测试模型对指令边界的敏感度。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://openai.com/business/customer-stories/intuit">Intuit 与 OpenAI 合作开发 NightFalcon 安全工具</a></strong> · OpenAI</p>
+<p>NightFalcon 结合 Intuit 业务上下文与 OpenAI 网络能力，声称 87% 的发现为真实漏洞并已修复，可作为企业 AI 安全实践参考。</p>
+</li>
+<li>
+<p><strong><a href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse">Meta 发布 Muse Charm 硬件设备</a></strong> · Meta Newsroom</p>
+<p>Muse Charm 售价 299 美元，限量发售，提供与个人 AI 代理交互的新入口，但仅限 Meta Lab 商店购买。</p>
+</li>
+<li>
+<p><strong><a href="https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery">NVIDIA Mokka：无 GPU 硬件验证 AI 工厂软件栈</a></strong> · NVIDIA Technical Blog</p>
+<p>Mokka 在 CPU 节点上模拟 GPU、SuperNIC 等，支持提前测试 Kubernetes GPU 栈，适合硬件交付前的软件开发与验证。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/qvac/visionpsy2-blog">VisionPsy2：面向端侧 VLM 的亚 10 亿参数模型</a></strong> · Hugging Face Blog</p>
+<p>Tether AI Research 发布 VisionPsy2，声称在移动芯片上平衡质量与性能，但未提供第三方基准验证。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens">Perplexity 发布 AI 网络攻击事件复盘</a></strong> · TechCrunch AI</p>
+<p>Perplexity 详细记录了一场自主 AI 驱动的网络攻击，展示了凭据收集到权限提升的过程，对安全团队有参考价值。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming">Google 推出 AI 游戏共创工具 Pillowfort</a></strong> · The Verge AI</p>
+<p>Pillowfort 是 Google 的实验性 AI 游戏制作工具，面向‘共创’场景，目前细节有限。</p>
+</li>
+</ul>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：Hugging Face Blog、Google AI Blog、OpenAI、Meta Newsroom、NVIDIA Technical Blog、TechCrunch AI、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-03</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-03.html</link>
@@ -800,78 +862,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Hugging Face Blog、OpenAI、Anthropic、NVIDIA Technical Blog、TechCrunch AI、Ars Technica、The Verge AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-20</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-20.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-20.html</guid>
-      <pubDate>Fri, 20 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval">Gemini API 推出工具检索：按需加载 schema，减少 token 消耗</a></p>
-<p><strong>来源</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval">Google AI Blog</a> · 2026-11-19</p>
-<!-- published_at: 2026-11-19T18:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Gemini Interactions API 预览版新增工具检索功能，可按需加载工具参数 schema，无需每次请求发送完整工具库。</li>
-<li>减少输入 token 的同时保持工具选择准确性，直接影响多工具智能体的成本和可靠性。</li>
-<li>使用 Gemini API 构建多工具智能体的开发者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需实测检索准确率与 token 节省的实际比例，尤其是在工具数量多且高度相似时是否仍能选对工具。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use">Gemini Mac 版支持操作电脑，可自动执行多步骤任务</a></p>
-<p><strong>来源</strong>：<a href="https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use">The Verge AI</a> · 2026-11-19</p>
-<!-- published_at: 2026-11-19T13:21:13-05:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Google Gemini 的 macOS 应用新增 computer use 功能，可跨本地文件、桌面应用和网页完成多步骤任务。</li>
-<li>将 AI 代理能力引入桌面操作系统，为自动化办公和复杂工作流提供新的集成方式。</li>
-<li>Mac 用户和希望将 AI 集成到桌面工作流的团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需验证其在非标准 UI 和复杂授权场景下的可靠性，以及是否需要额外确认步骤来防止误操作。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast">OpenAI 公布 Performance Factory：用 Codex 自动优化 ChatGPT 性能</a></strong> · OpenAI</p>
-<p>OpenAI 使用 Codex 驱动的自动化工作流发现和修复性能问题，以保持 ChatGPT 快速响应。</p>
-</li>
-<li>
-<p><strong><a href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time">272 个生产运行预测微调时间：共享 GPU 集群的端到端研究</a></strong> · Hugging Face Blog</p>
-<p>作者基于 272 次生产运行预测生成式语言模型的微调时间，为共享 GPU 集群调度提供依据。</p>
-</li>
-<li>
-<p><strong><a href="https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo">NVIDIA Dynamo 减少强化学习 rollout 瓶颈</a></strong> · NVIDIA Technical Blog</p>
-<p>NVIDIA Dynamo 通过 KV 感知路由和压缩权重分发加速分布式 rollout 生成，降低强化学习训练延迟。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300">Meta Muse Charm 可能定价 300 美元</a></strong> · TechCrunch</p>
-<p>据报道 Meta 的 Tamagotchi 风格 AI 设备 Muse Charm 可能售价 300 美元，公司未否认。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats">Google 将 AI 聊天置于搜索主页侧边栏</a></strong> · The Verge AI</p>
-<p>用户现在可以在 Google 主页打开侧边栏查看最近的 AI 搜索记录，便于继续对话。</p>
-</li>
-<li>
-<p><strong><a href="https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli">GitHub CLI 支持用事件流等待 PR 状态变化</a></strong> · GitHub Changelog</p>
-<p>gh v2.105.0 新增 gh event listen，可订阅 PR 事件并以 JSON 行输出，避免轮询。</p>
-</li>
-<li>
-<p><strong><a href="https://developers.cloudflare.com/changelog/post/2026-11-18-agent-lee-attachments">Cloudflare Agent Lee 支持附件文件</a></strong> · Cloudflare Changelog</p>
-<p>用户在 Agent Lee 中可直接附加图片、PDF 和文本文件，Agent 会读取文件内容回答问题。</p>
-</li>
-<li>
-<p><strong><a href="https://vercel.com/changelog/liquid-ais-d1-2-and-d1-2-ultra-are-now-available-on-ai-gateway">Liquid AI 决策模型上线 Vercel AI Gateway</a></strong> · Vercel Changelog</p>
-<p>Liquid AI 的 d1.2 系列模型在 AI Gateway 提供音频输入和边界框支持，返回结构化答案。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：AI 代理正从对话界面转向操作系统级集成，但可靠性验证仍滞后于功能发布。 Gemini 同时开放了 macOS 电脑操作和 API 工具检索；前者让模型直接操作用户系统，后者试图用按需加载减少多工具场景的错误率。两者都指向同一个方向：扩大代理可触达的范围，同时控制复杂度带来的成本。 开发者需要在集成这些能力时建立额外验证层，例如操作历史回放和工具调用审计，不能依赖厂商默认行为保证安全。 在真实任务中对比 Gemini 电脑操作与 API 工具调用的任务成功率和用户干预频率，追踪多步骤任务是否出现错误累积。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Google AI Blog、OpenAI、Hugging Face Blog、NVIDIA Technical Blog、TechCrunch、GitHub Changelog、Cloudflare Changelog、Vercel Changelog、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
