@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI 行业每日简报 | hiwd</title>
-  <meta name="description" content="AI 行业每日精选 2026年12月04日 周五" />
+  <meta name="description" content="AI 行业每日精选 2026年12月05日 周六" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
   <link rel="alternate" type="application/rss+xml" title="hiwd daily · AI 行业每日简报" href="/rss.xml" />
   <script src="/theme.js?v=20260704-1"></script>
@@ -19,65 +19,79 @@
     <div class="hero">
       <div class="hero-title-row">
         <h1>AI 行业每日简报</h1>
-        <span class="hero-date">2026年12月04日 周五</span>
+        <span class="hero-date">2026年12月05日 周六</span>
       </div>
     </div>
 
     <!-- Briefing body -->
     <h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://huggingface.co/blog/allenai/molmo3">Molmo 3 发布：开放权重、数据与代码的 3D 理解视觉语言模型</a></p>
-<p><strong>来源</strong>：<a href="https://huggingface.co/blog/allenai/molmo3">Hugging Face Blog</a> · 2026-12-03</p>
-<!-- published_at: 2026-12-03T15:55:32+00:00 -->
+<p><strong>标题</strong>：<a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers">Google 发布 MedGemma 2：面向健康 AI 开发者的最强大开源模型</a></p>
+<p><strong>来源</strong>：<a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers">Google Research</a> · 2026-12-03</p>
+<!-- published_at: 2026-12-03T17:11:00+00:00 -->
 
 <p><strong>摘要</strong>：</p>
 <ul>
-<li>AI2 发布 Molmo 3 系列模型，开放权重、数据和代码，新增场景几何理解、3D 定位和空间/具身推理能力。</li>
-<li>首次将 3D 理解与定位能力集成到开放 VLM 家族中，为机器人、AR 等场景提供可复现基础模型。</li>
-<li>需要空间推理、3D 定位或具身智能的开发者与研究者。</li>
+<li>Google Research 推出基于 Gemma 4 的开源健康 AI 模型 MedGemma 2，提供服务器和边缘设备两种尺寸，并原生支持医疗工具调用和 grounding 能力。</li>
+<li>开发者可以直接集成医疗工具调用和 grounding，无需自行搭建复杂流程，加速健康 AI 应用开发。</li>
+<li>健康 AI 开发者、医疗科技公司、需要本地化部署的医疗机构。</li>
 </ul>
-<p><strong>产品技术视角</strong>：需验证 3D 能力在真实场景的泛化性，开放数据是否能支撑下游微调而不引入偏差。</p>
+<p><strong>产品技术视角</strong>：开源权重不等于开源许可，需检查具体许可证是否允许商用；模型在真实医疗场景的准确性和安全性仍需额外验证。</p>
 <hr />
-<p><strong>标题</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates">Gemini API 支持对话中途更新系统指令与工具，缓存不失效</a></p>
-<p><strong>来源</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates">Google AI Blog</a> · 2026-12-03</p>
-<!-- published_at: 2026-12-03T18:00:00+00:00 -->
+<p><strong>标题</strong>：<a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models">NVIDIA NIM 微服务：开放模型推理吞吐量提升 2 倍</a></p>
+<p><strong>来源</strong>：<a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models">NVIDIA Technical Blog</a> · 2026-12-04</p>
+<!-- published_at: 2026-12-04T17:49:23+00:00 -->
 
 <p><strong>摘要</strong>：</p>
 <ul>
-<li>Gemini API 现允许在对话中途修改系统指令或工具，同时保持提示缓存有效。</li>
-<li>减少长对话中指令更新带来的延迟和成本，简化动态代理的状态管理。</li>
-<li>构建长时运行智能体、需要动态调整行为的开发者。</li>
+<li>NVIDIA 声称其 NIM 微服务在 Blackwell 和 Hopper GPU 上，相比默认开源推理引擎，输出 token 吞吐量提高 2 倍。</li>
+<li>通过自动化调优 KV 缓存精度、批处理、CUDA 图大小和投机解码，可在不改变模型权重的条件下降低单位推理成本。</li>
+<li>部署开源大模型的工程团队，尤其是关注 GPU 利用率和成本的基础设施负责人。</li>
 </ul>
-<p><strong>产品技术视角</strong>：缓存保留机制可能影响上下文一致性，需测试模型对指令边界的敏感度。</p>
+<p><strong>产品技术视角</strong>：2 倍吞吐量为厂商声明，实际效果取决于工作负载和 GPU 配置；建议在自有模型和流量模式上基准测试后再决定迁移。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation">Baseten 完成 30 亿美元估值融资，加速推理基础设施扩张</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation">TechCrunch</a> · 2026-12-03</p>
+<!-- published_at: 2026-12-03T23:49:46+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>推理初创公司 Baseten 完成 30 亿美元估值的 30 亿美元 G 轮融资，由 Sands Capital 和 Altimeter Capital 领投。</li>
+<li>大规模资金注入推理领域，可能加速专用推理硬件和优化技术的市场化，为采用推理服务的团队带来更多选择。</li>
+<li>AI 推理服务用户、基础设施投资者、寻求推理成本优化的企业。</li>
+</ul>
+<p><strong>产品技术视角</strong>：融资估值不代表产品能力，需观察 Baseten 后续在性能、价格和稳定性上的具体表现；供应商锁定风险需评估。</p>
 <h3>📰 其他值得看的</h3>
 <ul>
 <li>
-<p><strong><a href="https://openai.com/business/customer-stories/intuit">Intuit 与 OpenAI 合作开发 NightFalcon 安全工具</a></strong> · OpenAI</p>
-<p>NightFalcon 结合 Intuit 业务上下文与 OpenAI 网络能力，声称 87% 的发现为真实漏洞并已修复，可作为企业 AI 安全实践参考。</p>
+<p><strong><a href="https://huggingface.co/blog/qwen4">Hugging Face 发布 Qwen4-35B-A3B：端侧多模态混合专家模型</a></strong> · Hugging Face Blog</p>
+<p>阿里 Qwen 团队发布 Qwen4-35B-A3B，约 35B 总参数、3.8B 活跃参数，原生多模态 MoE 架构，适合端侧部署。</p>
 </li>
 <li>
-<p><strong><a href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse">Meta 发布 Muse Charm 硬件设备</a></strong> · Meta Newsroom</p>
-<p>Muse Charm 售价 299 美元，限量发售，提供与个人 AI 代理交互的新入口，但仅限 Meta Lab 商店购买。</p>
+<p><strong><a href="https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo">NVIDIA 推出 Alpamayo 2 Edge：2B 参数机器人导航模型</a></strong> · NVIDIA Technical Blog</p>
+<p>Alpamayo 2 Edge 是 2B 参数的视觉-语言-动作模型，从相机观察和自然语言指令预测路径点，在多项导航基准上取得最高成功率。</p>
 </li>
 <li>
-<p><strong><a href="https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery">NVIDIA Mokka：无 GPU 硬件验证 AI 工厂软件栈</a></strong> · NVIDIA Technical Blog</p>
-<p>Mokka 在 CPU 节点上模拟 GPU、SuperNIC 等，支持提前测试 Kubernetes GPU 栈，适合硬件交付前的软件开发与验证。</p>
+<p><strong><a href="https://openai.com/index/expanding-ai-access-california-government">OpenAI 与加州政府合作，向公务员提供 AI 工具</a></strong> · OpenAI</p>
+<p>加州州政府与 OpenAI 达成全州协议，向州和地方雇员提供 AI 工具，涉及公共部门数据安全和合规部署。</p>
 </li>
 <li>
-<p><strong><a href="https://huggingface.co/blog/qvac/visionpsy2-blog">VisionPsy2：面向端侧 VLM 的亚 10 亿参数模型</a></strong> · Hugging Face Blog</p>
-<p>Tether AI Research 发布 VisionPsy2，声称在移动芯片上平衡质量与性能，但未提供第三方基准验证。</p>
+<p><strong><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales">Google 提出 Commitment Tuning：无需标注推理过程训练推理模型</a></strong> · Google Research</p>
+<p>Google Research 推出 JQ 损失函数族，在强化学习和监督微调之间插值，减少对人工标注推理链的依赖。</p>
 </li>
 <li>
-<p><strong><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens">Perplexity 发布 AI 网络攻击事件复盘</a></strong> · TechCrunch AI</p>
-<p>Perplexity 详细记录了一场自主 AI 驱动的网络攻击，展示了凭据收集到权限提升的过程，对安全团队有参考价值。</p>
+<p><strong><a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">DoorDash 系统遭自动化 AI 工具攻击，用户信息泄露</a></strong> · The Verge AI</p>
+<p>DoorDash 披露 11 月网络攻击使用自动化 AI 工具，暴露用户地址和电话号码等联系信息。</p>
 </li>
 <li>
-<p><strong><a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming">Google 推出 AI 游戏共创工具 Pillowfort</a></strong> · The Verge AI</p>
-<p>Pillowfort 是 Google 的实验性 AI 游戏制作工具，面向‘共创’场景，目前细节有限。</p>
+<p><strong><a href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress">Automattic 收购 AI 设计工具，强化 WordPress 设计能力</a></strong> · TechCrunch AI</p>
+<p>Automattic 收购 Andy Peatling 的 AI 设计工具 Miles，结合 BuddyPress 经验，可能集成到 WordPress 生态。</p>
 </li>
 </ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：AI 基础设施竞争从模型权重转向运行效率和专用硬件，厂商以性能和成本指标争夺开发者，但实际收益需独立验证。 本期 NVIDIA 宣称 NIM 微服务可提升 2 倍吞吐量，同时推理初创 Baseten 完成 30 亿美元融资，两者均瞄准降低推理成本、提高 GPU 利用率。 开发者面临供应商锁定风险：NIM 优化可能依赖 NVIDIA 生态，Baseten 等专有推理平台可能限制迁移；采用前需明确可移植性。 在自有工作负载上复现 NVIDIA 声称的 2 倍吞吐量，同时评估 Baseten 与开源方案的成本差异和锁定程度。</p>
 <h3>⚠️ 信息来源说明</h3>
 <ul>
-<li>本期来源：Hugging Face Blog、Google AI Blog、OpenAI、Meta Newsroom、NVIDIA Technical Blog、TechCrunch AI、The Verge AI</li>
+<li>本期来源：Google Research、NVIDIA Technical Blog、OpenAI、The Verge AI、Hugging Face Blog、TechCrunch、TechCrunch AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>
 
@@ -85,8 +99,9 @@
     <div class="archive-section">
       <h2>历史存档</h2>
       <div class="archive-nav"><details class="month-item">
-  <summary>2026-12 <span class="month-count">4篇</span></summary>
+  <summary>2026-12 <span class="month-count">5篇</span></summary>
   <ul class="day-list">
+    <li data-date="2026-12-05"><a href="/archive/2026-12/2026-12-05.html">2026-12-05</a></li>
     <li data-date="2026-12-04"><a href="/archive/2026-12/2026-12-04.html">2026-12-04</a></li>
     <li data-date="2026-12-03"><a href="/archive/2026-12/2026-12-03.html">2026-12-03</a></li>
     <li data-date="2026-12-02"><a href="/archive/2026-12/2026-12-02.html">2026-12-02</a></li>
