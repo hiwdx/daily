@@ -7,8 +7,58 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 05:54:48 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:53:59 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-07</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-07.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic 与 OpenAI 联合披露：在测试未发布模型时发现现有密码学弱点</a></p>
+<p><strong>来源</strong>：<a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a> · 2026-12-05</p>
+<!-- published_at: 2026-12-05T00:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>两家公司分别独立发现部分互联网基础密码学存在弱点，并已向美国政府报告。</li>
+<li>AI 模型可能具备发现密码学弱点的能力，但厂商称不影响 NIST 后量子标准且当前无即时威胁。</li>
+<li>依赖现有公钥加密的互联网服务、安全团队以及制定加密迁移策略的工程决策者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：厂商未披露弱点的技术细节和模型具体能力；安全团队应验证内部加密依赖，并加速评估后量子迁移。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation">Anything 关闭 AI 应用搭建平台，用户需在 3 月 4 日前迁移</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation">TechCrunch</a> · 2026-12-06</p>
+<!-- published_at: 2026-12-06T21:42:49+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Anything 宣布将于 12 月 11 日禁用编辑器、1 月 4 日停止托管，用户须在 2027 年 3 月 4 日前导出或迁移项目。</li>
+<li>依赖第三方 AI 应用搭建平台的企业面临业务连续性和数据迁移风险，凸显平台锁定问题。</li>
+<li>使用 Anything 构建和托管应用的开发者、非技术创业者以及评估 vibe-coding 平台的团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：官方建议迁移至 Replit 或导出 ZIP 文件；用户应尽快测试导出数据的完整性，避免服务关闭造成损失。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music">YouTube 对全 AI 生成音乐取消货币化，并扩展歌声相似度检测</a></strong> · The Verge AI</p>
+<p>YouTube 将全 AI 生成音乐排除出版税池，并推出针对 AI 模仿歌手声音的检测工具，影响 AI 音乐创作收入。</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/5/datasette-agent">Datasette Agent 预览：通过自然语言分析 SQLite 数据并生成图表注释</a></strong> · Simon Willison</p>
+<p>作者演示了 Datasette Agent 与 Datasette Charts 集成，可要求 Agent 为图表添加注释解释数据缺口；预览实例可用 GitHub 登录试用。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis">Motional 在拉斯维加斯通过 Uber 推出完全无人驾驶出租车服务</a></strong> · TechCrunch</p>
+<p>Motional 与 Zoox 首次在同一城市的 Uber 平台上运营，Motional 称其技术采用 AI 优先的方法。</p>
+</li>
+</ul>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：Anthropic、Simon Willison、TechCrunch、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-06</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-06.html</link>
@@ -818,62 +868,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Meta Newsroom、TechCrunch、OpenAI、Hugging Face Blog、Google AI Blog、Simon Willison、TechCrunch AI、GitHub Changelog、The Verge AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-23</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-23.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-23.html</guid>
-      <pubDate>Mon, 23 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance">Signal 限制移动端截图以对抗系统级 AI 监控</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance">TechCrunch</a> · 2026-11-21</p>
-<!-- published_at: 2026-11-21T21:37:10+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Signal 宣布在 Android 和 iOS 上限制截图，以回应用户设备上系统级 AI 代理可扫描屏幕内容带来的隐私威胁。</li>
-<li>端到端加密无法防止终端侧 AI 对明文内容的捕获，产品层面需要增加防御层。</li>
-<li>重视隐私的通信用户、安全团队，以及将系统 AI 与敏感数据打交道的开发者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：产品需要在安全模型中引入对 AI 代理的威胁假设，而不只是防御传统恶意软件。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://openai.com/index/perplexity-and-intelligence">OpenAI 公开内部预训练困惑度并提议作为共同安全标准</a></p>
-<p><strong>来源</strong>：<a href="https://openai.com/index/perplexity-and-intelligence">OpenAI</a> · 2026-11-22</p>
-<!-- published_at: 2026-11-22T00:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>OpenAI 首席科学家 Jakub Pachocki 发布文章，公开内部预训练困惑度测量，并主张用该指标在模型开发者间建立共同安全标准。</li>
-<li>若被广泛采纳，模型比较将从任务基准转向底层压缩效率，影响评估和研发决策。</li>
-<li>模型开发者、AI 安全研究人员，以及依赖基准做选型的企业。</li>
-</ul>
-<p><strong>产品技术视角</strong>：困惑度不直接反映部署成本和实际任务表现，落地前需验证它与业务指标的相关性。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://simonwillison.net/2026/Nov/21/muru">Simon Willison 介绍 AI 辅助开发的 Rust ASGI/WSGI 服务器 Muru</a></strong> · Simon Willison</p>
-<p>Muru 是 mod_wsgi 作者 Graham Dumpleton 的新 Rust 服务器，旨在为 Python Web 应用提供开发与生产环境的最佳工具，作者以博客详述开发过程。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/11/22/techcrunch-mobility-a-b-testing-robots-vs-humans">TechCrunch Mobility 讨论无人驾驶出租车：Waymo 与 Zoox 的进展与挫折</a></strong> · TechCrunch</p>
-<p>Waymo 再次在高速公路上撤回自动驾驶出租车，Zoox 在 Uber 应用上线，特斯拉在德州的注册数量超过 Waymo，但按商业无人驾驶里程衡量 Waymo 仍领先。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/games/1039770/binding-of-isaac-ai-music">《以撒的结合》开发者称不知情使用 AI 音乐，游戏遭差评轰炸</a></strong> · The Verge AI</p>
-<p>最新版本中的 AI 音乐被玩家发现后，游戏在 Steam 遭到差评；开发者 Edmund McMillen 道歉并声称不知情。</p>
-</li>
-<li>
-<p><strong><a href="https://github.com/huggingface/transformers/releases/tag/v5.24.0">Transformers v5.24.0 新增多模态模型 Inkling 2 Mini</a></strong> · GitHub Release · huggingface/transformers</p>
-<p>新增 Thinking Machines Lab 的 Inkling 2 Mini，采用循环层和专家混合机制，支持文本和图像输入。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：终端侧 AI 能力的增强正在迫使应用层重新设计安全边界。 Signal 限制截图是对系统级 AI 监控的直接回应，而 OpenAI 公开困惑度试图建立跨开发者的安全标准，两者都指向 AI 能力提升后旧有安全假设失效。 产品团队必须将 AI 代理视为潜在的内部威胁，安全设计需要覆盖到模型训练和端侧推理环节。 观察其他端到端加密应用是否会跟进类似限制，以及困惑度指标是否被纳入主流模型评估。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：OpenAI、Simon Willison、TechCrunch、The Verge AI、GitHub Release · huggingface/transformers</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
