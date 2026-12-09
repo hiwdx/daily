@@ -7,8 +7,54 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 12:56:27 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:09:25 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-10</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-10.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work">Google 推出 Gemini Minis：面向工作的可爱 AI 助手</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work">TechCrunch</a> · 2026-12-09</p>
+<!-- published_at: 2026-12-09T14:30:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Google 发布 Gemini Minis，一种具有个性面孔的 AI 助手，可执行工作任务。</li>
+<li>将 AI 助手拟人化可能提高消费者接受度，并推动企业任务自动化采用。</li>
+<li>使用 Google 工作空间的企业用户和消费者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需验证 Minis 与现有 Gemini 功能的重叠及定制化能力是否足以吸引用户。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://openai.com/index/mazda-openai-automotive-design-astra">OpenAI 与 Mazda 合作，用 Astra 优化汽车设计</a></strong> · OpenAI</p>
+<p>OpenAI 与 Mazda 合作，将 AI 应用于空气动力学和碰撞安全设计，展示物理工程中的模型能力。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up">IBM Research 发布 CUGA：可主动唤醒的智能体</a></strong> · Hugging Face Blog</p>
+<p>CUGA 智能体可定期唤醒、执行任务并汇报，适合团队自动化场景。</p>
+</li>
+<li>
+<p><strong><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research">Google 与南非合作开发 Policy Compass，面向政策制定者的 AI 研究助手</a></strong> · Google AI Blog</p>
+<p>Google Research 与南非总统府合作，共同设计早期 AI 研究助手，帮助政策制定者测试草案。</p>
+</li>
+<li>
+<p><strong><a href="https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation">NVIDIA 发布 GPU 节点健康验证工具</a></strong> · NVIDIA Technical Blog</p>
+<p>NVIDIA Health Validation 提供共享健康检查目录，可评估 GPU 节点状态并生成 NodeVerdict。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses">Hercules 获 4100 万美元融资，将 vibe coding 引入企业</a></strong> · TechCrunch</p>
+<p>前 Fig 创始人创办 Hercules，获 General Catalyst 领投的 A 轮融资，目标让业务人员通过 vibe coding 构建日常运营软件。</p>
+</li>
+</ul>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：TechCrunch、OpenAI、Hugging Face Blog、Google AI Blog、NVIDIA Technical Blog</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-09</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-09.html</link>
@@ -784,86 +830,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Hugging Face Blog、TechCrunch、The Verge AI、GitHub Changelog</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-26</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-26.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-26.html</guid>
-      <pubDate>Thu, 26 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space">FCC有条件批准SpaceX部署多达100万颗卫星的太空数据中心星座</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space">TechCrunch</a> · 2026-11-25</p>
-<!-- published_at: 2026-11-25T20:56:44+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>美国联邦通信委员会有条件批准SpaceX部署和运营最多100万颗卫星的轨道数据中心业务。</li>
-<li>将AI数据中心基础设施延伸到太空，可能改变算力部署的成本、能耗和物理约束。</li>
-<li>需要大规模算力的AI公司和数据中心运营商，以及关注轨道资源与光污染的监管机构。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需关注有条件批准中的具体条款（如轨道碎片减缓、频谱共享），以及后续发射和运营时间表是否明确。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control">Muse个人AI代理在英国上线，可连接用户现有应用执行任务</a></p>
-<p><strong>来源</strong>：<a href="https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control">Meta Newsroom</a> · 2026-11-24</p>
-<!-- published_at: 2026-11-24T06:00:04+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Meta的Muse个人AI助手现已在英国面向成年人开放，可连接邮箱、日历和购物应用等执行退款、续保等任务。</li>
-<li>个人自主代理进入更多主流市场，直接与用户高频生活场景集成，加速自主执行类产品的落地。</li>
-<li>英国普通用户，以及关注个人AI代理商业化路径的开发者和竞争对手。</li>
-</ul>
-<p><strong>产品技术视角</strong>：代理执行任务时的权限范围、错误恢复机制和用户控制边界仍是关键未知，需实际使用验证。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants">研究者发布多智能体社交模拟评估LLM助手社交推理能力</a></p>
-<p><strong>来源</strong>：<a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants">Google Research</a> · 2026-11-25</p>
-<!-- published_at: 2026-11-25T17:10:27+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Google Research提出一个基于多智能体社交模拟的评估框架，量化AI助手从用户主观叙述中理解社交情境的能力。</li>
-<li>为评估LLM在模糊、主观社交场景中的推理能力提供可验证的基准，有助于改善助手的安全性和鲁棒性。</li>
-<li>构建对话式AI助手和社交推理模型的研究者与产品团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：这种模拟评估的可扩展性和与真实用户行为的差距尚需独立验证，避免对社交理解能力过度乐观。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://openai.com/index/searching-for-distant-planets-with-astra">业余天文学家使用Codex和Astra在公开望远镜数据中寻找系外行星迹象</a></strong> · OpenAI</p>
-<p>两位业余天文学家使用Codex和Astra分析公开望远镜数据，并给专业天文学家提供候选位置。</p>
-</li>
-<li>
-<p><strong><a href="https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents">科学家划出AI代理研究任务的伦理红线</a></strong> · Hugging Face Blog</p>
-<p>研究人员强调，将任务委派给AI代理并不能免除科学家对工作方法和结果的最终责任。</p>
-</li>
-<li>
-<p><strong><a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state">金州勇士队将Gemini集成到整个球队生态</a></strong> · Google AI Blog</p>
-<p>Google Gemini成为勇士队、女篮球队和球馆的官方AI合作伙伴，面向球迷推出互动体验。</p>
-</li>
-<li>
-<p><strong><a href="https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling">通过寄存器回收优化RTX Blackwell上的NVFP4注意力</a></strong> · NVIDIA Technical Blog</p>
-<p>NVIDIA展示如何通过寄存器重用提升NVFP4注意力内核在消费级GPU上的性能。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it">AI数据中心建设难度增加，新云厂商感受压力</a></strong> · TechCrunch AI</p>
-<p>英伟达表示在数据中心准备就绪前不会兜底，新云厂商面临建设延迟和债务成本上升。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent">谷歌为自定义AI视频信息流申请专利，引发娱乐业担忧</a></strong> · The Verge AI</p>
-<p>谷歌专利设想无休止的AI生成视频流，用户成为每个故事的主角，引发内容生态担忧。</p>
-</li>
-<li>
-<p><strong><a href="https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga">IBM Research构建基于CUGA的印度语语音代理</a></strong> · Hugging Face Blog</p>
-<p>IBM使用CUGA构建小型语音代理，帮助印地语等地区语言用户获取英语为主的数字知识。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：AI基础设施正在向「非传统部署环境」与「个体信任边界」两端同时扩张，但监管与责任机制尚不匹配。 FCC批准SpaceX太空数据中心的同时，Meta的Muse代理开始访问用户的邮箱和购物账户——前者把算力推向物理极限，后者把权限交给个人生活。 从业者需要同时关注极端部署的工程约束和日常代理的信任危机，两者都缺乏可复用的验证标准。 跟踪SpaceX星座的实际发射与Muse在英国的用户投诉，观察监管是否跟进。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：OpenAI、Hugging Face Blog、Google AI Blog、Meta Newsroom、Google Research、NVIDIA Technical Blog、TechCrunch AI、TechCrunch、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
