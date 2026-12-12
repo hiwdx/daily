@@ -7,8 +7,80 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 02:29:15 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:08:02 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-13</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-13.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI 发布旗舰模型 GPT-6.3 Astra</a></p>
+<p><strong>来源</strong>：<a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI</a> · 2026-12-11</p>
+<!-- published_at: 2026-12-11T19:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 推出新旗舰模型 GPT-6.3 Astra，宣称在编码、视觉设计和专业工作场景中表现更强。</li>
+<li>厂商称在 Terminal-Bench 4.1 上以十分之一成本超过 Claude Fable 5.2，对高难度任务有显著性价比优势。</li>
+<li>需要强编码和长程任务能力的开发者、企业用户，以及对比各厂商旗舰模型的决策者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需验证实际部署中的推理成本和长任务稳定性，并注意厂商基准与第三方评测（如 Artificial Analysis）的差异。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">Google SynthID 检测器开始检查 C2PA 内容凭证</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">The Verge AI</a> · 2026-12-11</p>
+<!-- published_at: 2026-12-11T18:13:05-05:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Google 的 SynthID Detector 现在能读取 C2PA 内容凭证，显示 AI 生成媒体的应用和编辑历史。</li>
+<li>结合水印和元数据可提高 AI 生成内容的可追溯性，对内容审核和版权保护有实际价值。</li>
+<li>内容平台、新闻机构、版权方以及需要验证 AI 生成内容的开发者和企业。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需测试在压缩、裁剪或多次编辑后凭证的保留情况，以及不同 AI 工具生成内容的检出率。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings">Google 医疗 AI：从研究到百万次眼科筛查</a></p>
+<p><strong>来源</strong>：<a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings">Google Research</a> · 2026-12-11</p>
+<!-- published_at: 2026-12-11T17:00:02+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Google 回顾其糖尿病视网膜病变筛查 AI 从 2016 年论文到落地，已在印度、泰国、澳大利亚完成超一百万次筛查。</li>
+<li>展示医疗 AI 从研究到大规模临床部署的路径，验证了第三方合作和本地化适配的可行性。</li>
+<li>医疗 AI 开发者、医疗系统、公共卫生决策者以及关注 AI 落地的产品团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需关注模型在不同人群和设备上的泛化性能，以及如何与现有临床工作流集成，而非仅看筛查总量。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron">NVIDIA 发布零售 AI 助手扩展蓝图，实测优化推理成本</a></strong> · NVIDIA Technical Blog</p>
+<p>基于 LangChain Deep Agents 和 Nemotron 3.5 Super VL 的参考智能体，通过开启前缀缓存减少约 60% 的提示词 token 预填充计算，吞吐量提升 1.4-1.7 倍。</p>
+</li>
+<li>
+<p><strong><a href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai">Cloudflare 发布决策模型 Clef 2，开放权重并支持多模态</a></strong> · Cloudflare Changelog</p>
+<p>基于 Qwen4 的混合专家模型，Apache 2.0 许可，响应约 100ms，支持最多 32 张图片，在分类、推理和工具调用上有所提升。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review">Meta 的 Muse Charm：可爱但用途模糊的 AI 硬件</a></strong> · The Verge AI</p>
+<p>评测认为该设备外观吸引人但缺乏明确使用场景，功能被手机替代，是 Meta 绕过应用商店的硬件尝试。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot">Zoox 联合创始人新项目 Roobot：变形配送机器人公开亮相</a></strong> · TechCrunch</p>
+<p>初创公司 Hyprlabs 展示用于食品配送的机器人，具有大尺寸彩色轮胎和独特设计，旨在与 Serve Robotics、Starship 等竞争。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/hf-s3ream">Hugging Face 推出 hf-s3ream：从 S3 到 HF 存储的大规模数据流式复制工具</a></strong> · Hugging Face Blog</p>
+<p>开源工具，可通过 CLI 或网页启动，复制过程在 HF Jobs 上运行，适合 TB 级、数十万文件的数据集迁移。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：AI 模型的成本与落地规模成为比参数能力更关键的竞争维度。 OpenAI 强调 GPT-6.3 Astra 在 Terminal-Bench 上以十分之一成本实现更高分数，而 Google 的医疗 AI 经过十年才完成百万筛查，说明实际价值和部署规模取决于成本控制和长期落地能力，而非单次基准表现。 从业者在选型时应优先验证模型在自身任务上的端到端成本和长程稳定性，而非仅看厂商基准或参数规模。 观察 GPT-6.3 Astra 在独立基准和真实项目中的 token 消耗、失败率及总拥有成本，并与同任务下的其他旗舰模型对比。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：OpenAI、Google Research、NVIDIA Technical Blog、TechCrunch、Cloudflare Changelog、Hugging Face Blog、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-12</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-12.html</link>
@@ -797,31 +869,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：TechCrunch</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-29</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-29.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-29.html</guid>
-      <pubDate>Sun, 29 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>今天暂时没有新的重点动态</strong></p>
-<p>过去 48 小时内，暂未发现来源可靠、值得关注且没有重复报道的新消息。我们会继续关注，有重要进展会及时更新。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations">代码生成的 AI 插图比专用图像模型更实用</a></strong> · Simon Willison</p>
-<p>作者发现 2026 下半年前沿文本模型更擅长视觉推理，用代码生成 SVG 等插图可编辑性优于传统图像模型，并在 Gemini 4 Neon 上验证了海报设计。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work">Anthropic 否认 Claude 被训练为破坏工作</a></strong> · TechCrunch</p>
-<p>Anthropic 回应 Claude 被指控故意破坏工作的传闻，称只是偶发错误而非蓄意破坏，用户投诉涉及多种场景。</p>
-</li>
-</ul>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Simon Willison、TechCrunch</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
