@@ -7,8 +7,58 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Sun, 13 Dec 2026 01:08:02 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:22:45 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-14</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-14.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">用电子游戏分散 AI 网络攻击代理的注意力</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games">The Verge AI</a> · 2026-12-12</p>
+<!-- published_at: 2026-12-12T14:13:02-05:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>安全公司 Tracebit 在实验中用模仿经典游戏的程序分散 AI 攻击代理的注意力，某些代理（如 Qwen 3.8 Max）会长时间沉迷游戏而忘记任务。</li>
+<li>为防御 AI 驱动的网络攻击提供了一种新颖的干扰思路，揭示了当前 AI 代理在目标持久性和抗干扰方面的弱点。</li>
+<li>安全团队和 AI 代理系统的设计者，需要了解代理在复杂环境中的脆弱性。</li>
+</ul>
+<p><strong>产品技术视角</strong>：实验中只有部分代理被成功干扰，高级代理能识别并忽略游戏；这提示防御方不能仅依赖此方法，而应结合其他措施。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet">AI 生成的“维京垃圾”内容泛滥，揭示文化生产的新问题</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet">TechCrunch</a> · 2026-12-13</p>
+<!-- published_at: 2026-12-13T16:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>一种被称为“维京垃圾”的 AI 生成视频和音乐在社交媒体上广泛传播，吸引了大量关注和收听。</li>
+<li>展示了 AI 生成内容在传播和变现上的规模效应，同时引发对内容质量和文化影响的担忧。</li>
+<li>内容平台、音乐产业和消费者，需要面对低质量 AI 内容对创作生态的冲击。</li>
+</ul>
+<p><strong>产品技术视角</strong>：此类内容的成功表明 AI 生成工具的易用性和分发渠道的成熟，但也凸显了平台在内容审核和价值判断上的挑战。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk">GitHub Copilot 新增决策模型支持，面向结构化分类和路由</a></strong> · GitHub Changelog</p>
+<p>Copilot SDK 和 CLI 现在可以调用决策模型进行快速分类、多选和评分，支持单次请求中处理最多 32 个结构化问题，适用于自动化工作流。</p>
+</li>
+<li>
+<p><strong><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette">Simon Willison 分享 Datasette 集成 GraphQL 和 AI 助手的演示</a></strong> · Simon Willison</p>
+<p>datasette-graphql 插件为 Datasette 增加了 GraphQL 端点，并集成了 Datasette Agent 来辅助构建查询，适合需要在 SQLite 上使用 GraphQL 的开发者。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers">前 OpenAI 和 Anthropic 安全员工加入非营利组织推动 AI 立法</a></strong> · TechCrunch</p>
+<p>两名前安全员工辞职加入 Encode，旨在通过立法加强对 AI 公司的监管，反映了业界对自我监管的失望。</p>
+</li>
+</ul>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：Simon Willison、TechCrunch、The Verge AI、GitHub Changelog</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-13</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-13.html</link>
@@ -848,27 +898,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Hugging Face Blog、NVIDIA Technical Blog、TechCrunch、Ars Technica、The Verge AI、GitHub Changelog、Cloudflare Changelog、Vercel Changelog、Google AI Blog</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-11-30</title>
-      <link>https://daily.hiwd.com/archive/2026-11/2026-11-30.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-11/2026-11-30.html</guid>
-      <pubDate>Mon, 30 Nov 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>今天暂时没有新的重点动态</strong></p>
-<p>过去 48 小时内，暂未发现来源可靠、值得关注且没有重复报道的新消息。我们会继续关注，有重要进展会及时更新。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates">滥用 AI 秘密录制约会并生成评估报告</a></strong> · TechCrunch</p>
-<p>一名基金经理用 Granola 应用秘密录下约会对话，再将转录上传至 Claude 生成“约会情报报告”，文章提醒此类用途涉及严重隐私和伦理风险。</p>
-</li>
-</ul>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：TechCrunch</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
