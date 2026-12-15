@@ -7,8 +7,76 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 01:48:28 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:56:55 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-16</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-16.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model">英伟达发布首个开放权重决策模型 Nemotron 3.5 Decision</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model">TechCrunch</a> · 2026-12-15</p>
+<!-- published_at: 2026-12-15T21:34:10+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>英伟达发布 8B 参数、开放权重、可定制的决策模型 Nemotron 3.5 Decision。</li>
+<li>开放权重让企业可将快速决策能力嵌入自有智能体，无需依赖闭源 API。</li>
+<li>需要低延迟、可定制决策模型的智能体开发者和企业。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需验证模型在工具选择、安全判断等任务上的准确率，并评估微调成本。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://huggingface.co/blog/phonon-small">OpenAI 开源 12MB 起的小型 TTS 模型 Phonon，面向边缘设备</a></p>
+<p><strong>来源</strong>：<a href="https://huggingface.co/blog/phonon-small">Hugging Face Blog</a> · 2026-12-15</p>
+<!-- published_at: 2026-12-15T00:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 开源三种更小的英文 TTS 模型，最小下载仅 11.5MB。</li>
+<li>5 倍以上的体积缩减让 TTS 可部署到微控制器、可穿戴设备等资源受限环境。</li>
+<li>开发离线语音交互的嵌入式、物联网和边缘计算团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需实测小模型在噪声环境下的合成质量和多音字处理，并留意仅支持英文。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option">GitHub Copilot 开放云端计算机使用，可在沙箱中运行和调试应用</a></strong> · GitHub Changelog</p>
+<p>开发者无需本地配置环境即可让 Copilot 在云端沙箱中运行、测试和调试应用，并与桌面应用交互。</p>
+</li>
+<li>
+<p><strong><a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI 披露利用推理模型实时编写堆漏洞利用的新方法</a></strong> · OpenAI</p>
+<p>安全研究团队利用推理模型自动化漏洞利用，可能改变漏洞严重性评估。</p>
+</li>
+<li>
+<p><strong><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic 联合 OpenAI、Meta 披露俄方虚假招聘行动</a></strong> · Anthropic</p>
+<p>三家 AI 公司共享检测指标，帮助平台识别类似虚假招聘活动。</p>
+</li>
+<li>
+<p><strong><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview">Google Flow 创意代理开放早期访问，支持多步骤生成</a></strong> · Google AI Blog</p>
+<p>Google AI Ultra 订阅者可在桌面端试用，代理可生成视觉、配音和音乐。</p>
+</li>
+<li>
+<p><strong><a href="https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry">NVIDIA 发布游戏开发更新：Shader Model 6.10 与 RTX 神经网络渲染</a></strong> · NVIDIA Technical Blog</p>
+<p>DirectX 线性代数在 HLSL 中普遍可用，RTX GPU 可运行神经网络着色器。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA 与 Kumo 推出表格基础模型 TLP，支持表格上下文学习</a></strong> · Hugging Face Blog</p>
+<p>表格基础模型编码器与 LLM 结合，可基于表格和文本描述进行预测。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use">OpenAI 桌面版 ChatGPT 推出语音控制计算机功能 Skydive</a></strong> · TechCrunch AI</p>
+<p>Skydive 号称速度比手动快 17 倍，适用于高频数字任务。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：AI 能力正从云端向边缘与沙箱下沉，但部署位置变化带来新验证负担。 OpenAI 开源 12MB 的 TTS 模型让语音交互可在微控制器上离线运行；GitHub Copilot 开放云端沙箱计算机使用，将完整开发循环移入受控环境。两者都降低了资源门槛，却把性能和安全风险转移到新载体。 从业者不能默认小模型或云沙箱与完整版能力等价，需针对目标环境重新测试延迟、准确率和数据泄露风险。 观察 Phonon 小模型在真实边缘设备上的词错误率，以及 Copilot 云沙箱的执行权限和资源配额。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：Hugging Face Blog、TechCrunch、Anthropic、Google AI Blog、NVIDIA Technical Blog、OpenAI、TechCrunch AI、GitHub Changelog</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-15</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-15.html</link>
@@ -804,78 +872,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：OpenAI、Hugging Face Blog、NVIDIA Technical Blog、TechCrunch AI、TechCrunch、The Verge AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-02</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-02.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-02.html</guid>
-      <pubDate>Wed, 02 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust">亚马逊发布首个开放权重模型 Ergo，瞄准企业智能体长任务</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust">TechCrunch</a> · 2026-12-01</p>
-<!-- published_at: 2026-12-01T17:45:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>亚马逊发布 Ergo，其首个内部开发的开放权重模型，参数规模 1.1 万亿，MoE 架构，活跃参数 550 亿，上下文 100 万 token，支持 SGLang 和 vLLM 部署，可本地运行。</li>
-<li>为企业提供可自有部署的 1.1T 级智能体模型，减少数据外泄风险，降低推理成本。</li>
-<li>需要构建复杂智能体工作流的企业开发者和 AI 平台团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：开放权重不等同于开放许可，商用前需核查许可证；1.1T 参数需要多卡或高内存环境，不是所有企业都能轻松运行。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date">Meta 开放 Muse Charm 智能体硬件购买，定价 299 美元</a></p>
-<p><strong>来源</strong>：<a href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date">The Verge AI</a> · 2026-12-01</p>
-<!-- published_at: 2026-12-01T12:34:13-05:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Meta 的 Muse Charm AI 智能体硬件今天开始接受订单，售价 299 美元，用户可通过询问 Muse 购买。</li>
-<li>第三方开发者可基于实体设备探索智能体交互入口，并获取用户行为数据。</li>
-<li>关注实体 AI 设备产品定义的硬件/软件团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：299 美元的定价与手机竞争，但续航、离线能力和开发接口尚未披露，需等待实际评测。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents">NVIDIA 发布太空计算平台，加速在轨数据处理与地理空间智能体</a></p>
-<p><strong>来源</strong>：<a href="https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents">NVIDIA Technical Blog</a> · 2026-12-01</p>
-<!-- published_at: 2026-12-01T19:40:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>NVIDIA 宣布全栈太空计算平台，包含 Kyber Galaxy 轨道 AI 服务器和地理空间智能体，将 Vera Rubin NVL72 性能带入太空。</li>
-<li>在轨 AI 计算可能加速卫星数据处理流程，降低对地面站的依赖。</li>
-<li>卫星运营商、地理空间数据分析团队及边缘基础设施供应商。</li>
-</ul>
-<p><strong>产品技术视角</strong>：太空环境下的功耗、散热和辐射防护仍需验证；平台尚在早期，实际工作负载性能未有公开基准。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Bedrock</a></strong> · OpenAI</p>
-<p>OpenAI 在 re:Invent 宣布 Cyber 模型登陆 Amazon Bedrock，并提供积分和联合工程支持。这是企业通过 AWS 获取 OpenAI 服务的新渠道。</p>
-</li>
-<li>
-<p><strong><a href="https://huggingface.co/blog/allenai/dr-tulu2">艾伦 AI 发布 DR Tulu 2：4B 参数的开放深度研究智能体</a></strong> · Hugging Face Blog</p>
-<p>DR Tulu 2 在 10 个基准中的 9 个上达到开放 DR 智能体最佳水平，平均准确率超过第二名的 31.2%，未使用蒸馏。模型、数据和代码全部开放。</p>
-</li>
-<li>
-<p><strong><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means">Anthropic 加密论文引发的安全恐慌被澄清</a></strong> · Ars Technica</p>
-<p>Ars Technica 分析认为论文描述的加密攻击离实战很远，不应过度解读为密码学末日。从业者应关注实际漏洞披露而非耸人标题。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation">AI 数据初创 Eon 获 2.5 亿美元融资，估值 70 亿美元</a></strong> · TechCrunch</p>
-<p>Eon 将备份数据转化为 AI 可用上下文，融资由 Georgian 领投。该轮融资反映资本继续押注 AI 数据准备环节。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop">Steam 因 AI 生成内容泛滥取消 2027 年 2 月游戏节</a></strong> · The Verge AI</p>
-<p>Valve 称需要改进审核流程以应对 AI 生成游戏提交的大幅增加。对独立开发者而言，AI 生成内容的可发现性环境正在恶化。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：AI 能力正在同时向开放权重、实体硬件和极端环境三个方向扩张，但每个方向的可用性仍被部署条件严格限制。 亚马逊 Ergo 提供了可本地部署的万亿参数模型，Meta Muse Charm 开放了消费级智能体硬件购买，NVIDIA 将 AI 算力推入太空。三者都是第三方可触达的入口，但分别面临许可证与算力、设备体验、环境可靠性等未验证条件。 开发者可以开始在这些新界面上做原型验证，但不应假设它们能立刻替代现有云 API 或移动设备。需要评估自托管成本、硬件 SDK 成熟度和在轨数据链路延迟。 未来两周应关注 Ergo 的商用许可条款、Muse Charm 的首批开发者反馈和 NVIDIA 太空平台的发射时间表。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：TechCrunch、OpenAI、Hugging Face Blog、NVIDIA Technical Blog、Ars Technica、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
