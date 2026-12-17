@@ -7,8 +7,76 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 09:29:37 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:56:02 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-18</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-18.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily">Meta 在印度上线 Muse 个人 AI 代理</a></p>
+<p><strong>来源</strong>：<a href="https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily">Meta Newsroom</a> · 2026-12-16</p>
+<!-- published_at: 2026-12-16T05:24:13+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Meta 宣布 Muse 个人 AI 代理开始在印度提供服务，可帮助用户处理购物、婚礼季穿搭和周末旅行等日常任务。</li>
+<li>Muse 进入人口大国印度，标志着消费级 AI 代理从演示走向大规模日常任务执行，考验多语言、商业集成和本地化能力。</li>
+<li>印度消费者、希望接入 Muse 的品牌与电商平台、以及关注 AI 代理大规模落地的开发者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：注意这是面向消费者的功能扩展，不是技术突破；开发者需验证其在低资源语言、复杂任务链和商业闭环中的真实完成率。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed">Google 发布生物医学开放嵌入模型 EmbeddingGemma</a></p>
+<p><strong>来源</strong>：<a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed">Google AI Blog</a> · 2026-12-17</p>
+<!-- published_at: 2026-12-17T17:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Google 推出面向健康 AI 开发者和研究人员的开放嵌入模型 EmbeddingGemma for Biomedicine，统一医学图像、临床文本和单细胞数据，支持私有离线搜索、分类和智能体应用。</li>
+<li>为医疗 AI 提供多模态统一嵌入，降低在隐私敏感场景中构建检索和智能体的门槛，但性能与泛化需实际验证。</li>
+<li>医疗 AI 开发者、医院和研究机构，以及需要离线处理患者数据的团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：开放权重不等同于即插即用；在真实医疗数据上的嵌入质量、跨模态对齐和计算成本需用自有基准测试，不能仅凭论文指标。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology">NVIDIA 发布 Auto-Ontology 工具包，为分析智能体提供业务上下文</a></p>
+<p><strong>来源</strong>：<a href="https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology">NVIDIA Technical Blog</a> · 2026-12-17</p>
+<!-- published_at: 2026-12-17T17:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>NVIDIA 推出开源 Auto-Ontology 工具包，从数据库元数据生成草稿本体，经专家审核后通过 MCP 或 REST 提供给智能体，并评估定义效果。</li>
+<li>解决企业智能体缺乏可复用业务语义的关键瓶颈，通过本体映射数据字段，使智能体能理解领域概念而非仅依赖表结构。</li>
+<li>构建企业分析智能体的数据工程团队、数据治理人员，以及使用 MCP 生态的开发者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：工具包依赖高质量数据库元数据和领域专家审核；评估其是否真正减少人工本体构建工作量，需在自有数据上试点，注意其覆盖的数据库类型和扩展性。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://openai.com/index/global-post-election-report">OpenAI 发布 2026 全球选举后报告</a></strong> · OpenAI</p>
+<p>报告总结 ChatGPT 在选举期间支持选民、打击滥用和装备防御者的经验，并指出两年间周活用户增加约十亿。值得关注其对 AI 在公共事务中滥用的具体案例与缓解措施。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2">IBM 发布 Granite Switch 4.1.2 决策适配器</a></strong> · Hugging Face Blog</p>
+<p>Granite Switch 支持在不重训基座模型的情况下组合决策、守护和语音能力，4.1.2 重点改进决策适配器性能。适合需要模块化更新模型能力的团队评估。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai">美国州检察长称无需新法律即可监管前沿 AI</a></strong> · TechCrunch AI</p>
+<p>跨党派州检察长联合起诉，主张现有法律足以应对 AI 危害，可能影响企业合规策略和州层面监管走向。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption">Signal 总裁警告 AI 或两年内终结私密通讯</a></strong> · The Verge AI</p>
+<p>Meredith Whittaker 在播客中讨论 AI 代理对隐私的威胁、后量子加密竞赛以及公众对大型科技公司的不满。提供了一个隐私倡导者对 AI 风险的尖锐视角。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：消费级 AI 代理开始规模化落地，但企业级部署仍依赖领域专用基础设施，两者之间的鸿沟正在扩大。 Meta 在印度推出 Muse 专注日常任务执行，而 NVIDIA 通过 Auto-Ontology 解决企业内部业务语义建模，两者目标完全不同。 开发者若从消费级代理经验直接迁移到企业场景，可能低估数据治理和语义映射的复杂度。 观察 Muse 在印度的任务完成率和企业采用 Auto-Ontology 后智能体的查询准确率提升数据。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：OpenAI、Hugging Face Blog、Google AI Blog、Meta Newsroom、NVIDIA Technical Blog、TechCrunch AI、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-17</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-17.html</link>
@@ -818,68 +886,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Google Research、NVIDIA Technical Blog、OpenAI、The Verge AI、Hugging Face Blog、TechCrunch、TechCrunch AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-04</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-04.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-04.html</guid>
-      <pubDate>Fri, 04 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://huggingface.co/blog/allenai/molmo3">Molmo 3 发布：开放权重、数据与代码的 3D 理解视觉语言模型</a></p>
-<p><strong>来源</strong>：<a href="https://huggingface.co/blog/allenai/molmo3">Hugging Face Blog</a> · 2026-12-03</p>
-<!-- published_at: 2026-12-03T15:55:32+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>AI2 发布 Molmo 3 系列模型，开放权重、数据和代码，新增场景几何理解、3D 定位和空间/具身推理能力。</li>
-<li>首次将 3D 理解与定位能力集成到开放 VLM 家族中，为机器人、AR 等场景提供可复现基础模型。</li>
-<li>需要空间推理、3D 定位或具身智能的开发者与研究者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需验证 3D 能力在真实场景的泛化性，开放数据是否能支撑下游微调而不引入偏差。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates">Gemini API 支持对话中途更新系统指令与工具，缓存不失效</a></p>
-<p><strong>来源</strong>：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates">Google AI Blog</a> · 2026-12-03</p>
-<!-- published_at: 2026-12-03T18:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Gemini API 现允许在对话中途修改系统指令或工具，同时保持提示缓存有效。</li>
-<li>减少长对话中指令更新带来的延迟和成本，简化动态代理的状态管理。</li>
-<li>构建长时运行智能体、需要动态调整行为的开发者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：缓存保留机制可能影响上下文一致性，需测试模型对指令边界的敏感度。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://openai.com/business/customer-stories/intuit">Intuit 与 OpenAI 合作开发 NightFalcon 安全工具</a></strong> · OpenAI</p>
-<p>NightFalcon 结合 Intuit 业务上下文与 OpenAI 网络能力，声称 87% 的发现为真实漏洞并已修复，可作为企业 AI 安全实践参考。</p>
-</li>
-<li>
-<p><strong><a href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse">Meta 发布 Muse Charm 硬件设备</a></strong> · Meta Newsroom</p>
-<p>Muse Charm 售价 299 美元，限量发售，提供与个人 AI 代理交互的新入口，但仅限 Meta Lab 商店购买。</p>
-</li>
-<li>
-<p><strong><a href="https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery">NVIDIA Mokka：无 GPU 硬件验证 AI 工厂软件栈</a></strong> · NVIDIA Technical Blog</p>
-<p>Mokka 在 CPU 节点上模拟 GPU、SuperNIC 等，支持提前测试 Kubernetes GPU 栈，适合硬件交付前的软件开发与验证。</p>
-</li>
-<li>
-<p><strong><a href="https://huggingface.co/blog/qvac/visionpsy2-blog">VisionPsy2：面向端侧 VLM 的亚 10 亿参数模型</a></strong> · Hugging Face Blog</p>
-<p>Tether AI Research 发布 VisionPsy2，声称在移动芯片上平衡质量与性能，但未提供第三方基准验证。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens">Perplexity 发布 AI 网络攻击事件复盘</a></strong> · TechCrunch AI</p>
-<p>Perplexity 详细记录了一场自主 AI 驱动的网络攻击，展示了凭据收集到权限提升的过程，对安全团队有参考价值。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming">Google 推出 AI 游戏共创工具 Pillowfort</a></strong> · The Verge AI</p>
-<p>Pillowfort 是 Google 的实验性 AI 游戏制作工具，面向‘共创’场景，目前细节有限。</p>
-</li>
-</ul>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Hugging Face Blog、Google AI Blog、OpenAI、Meta Newsroom、NVIDIA Technical Blog、TechCrunch AI、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
