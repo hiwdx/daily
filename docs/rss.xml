@@ -7,8 +7,68 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 01:56:02 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:43:44 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-19</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-19.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI 发布 GPT-Live-1.2，支持全双工视频</a></p>
+<p><strong>来源</strong>：<a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI</a> · 2026-12-18</p>
+<!-- published_at: 2026-12-18T08:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 推出 GPT-Live-1.2，语音模型能同时听、说、看视频。</li>
+<li>全双工视频能力使开发者能构建更自然的实时多模态交互应用。</li>
+<li>需要实时语音和视频交互的开发者与产品团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：应评估模型在真实网络条件下的延迟与打断处理，而非仅看演示。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it">Thinking Machines 实时 AI 模型进入有限预览</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it">TechCrunch</a> · 2026-12-18</p>
+<!-- published_at: 2026-12-18T01:32:25+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Thinking Machines Lab 在美国推出免费网页演示 Inkling Interaction，支持语音、视频和屏幕共享。</li>
+<li>实时多模态模型竞争加剧，开发者可提前评估新选项。</li>
+<li>关注语音、视频交互模型的开发者和产品团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：预览范围有限，需测试模型可用性和配额限制。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">利用 NVIDIA Nemotron 3.5 Transcribe 优化阿拉伯语 ASR</a></strong> · Hugging Face Blog</p>
+<p>NVIDIA 在 SADA 测试集上发现阿拉伯语指令相比英语指令可将 WER 降低 19.9%，提示语言选择影响 ASR 效果。</p>
+</li>
+<li>
+<p><strong><a href="https://www.anthropic.com/conjectures">Anthropic 推出 Claude Conjectures，共享生物学候选发现</a></strong> · Anthropic</p>
+<p>Anthropic 分享数百个由 Claude 智能体分析基因组数据得出的候选发现，并开放给科学家验证。</p>
+</li>
+<li>
+<p><strong><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app">Google Finance 应用登陆 iOS</a></strong> · Google AI Blog</p>
+<p>Google Finance 在 iOS 上线，提供实时市场数据和自定义关注列表。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing">Transluce 报告称前沿实验室未对安全评估者开放聊天机器人访问</a></strong> · TechCrunch AI</p>
+<p>Transluce 指出外部评估者难以获取 AI 聊天机器人进行心理健康影响测试。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">Anthropic 提供 1 亿美元资助科学家验证 Claude 猜想</a></strong> · The Verge AI</p>
+<p>Anthropic 设立 1 亿美元项目，鼓励科学家验证 Claude 提出的生物学假说。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：多模态实时模型密集发布，但“能用”和“可靠”之间存在巨大鸿沟，开发者需要亲自验证边界。 GPT-Live-1.2 宣称原生全双工视频，是重榜模型发布；Thinking Machines 的实时模型仅有限预览，展示能力但未全面开放。 产品团队不能仅根据发布会决定采用，需在真实场景中评估延迟、打断和隐私风险。 未来两周内，开发者社区对 GPT-Live-1.2 的延迟、多模态切换和 API 定价反馈。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：OpenAI、Anthropic、TechCrunch、Hugging Face Blog、Google AI Blog、TechCrunch AI、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-18</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-18.html</link>
@@ -810,82 +870,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：OpenAI、Hugging Face Blog、NVIDIA Technical Blog、TechCrunch、The Verge AI、GitHub Changelog、Cloudflare Changelog、Vercel Changelog</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-05</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-05.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-05.html</guid>
-      <pubDate>Sat, 05 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers">Google 发布 MedGemma 2：面向健康 AI 开发者的最强大开源模型</a></p>
-<p><strong>来源</strong>：<a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers">Google Research</a> · 2026-12-03</p>
-<!-- published_at: 2026-12-03T17:11:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Google Research 推出基于 Gemma 4 的开源健康 AI 模型 MedGemma 2，提供服务器和边缘设备两种尺寸，并原生支持医疗工具调用和 grounding 能力。</li>
-<li>开发者可以直接集成医疗工具调用和 grounding，无需自行搭建复杂流程，加速健康 AI 应用开发。</li>
-<li>健康 AI 开发者、医疗科技公司、需要本地化部署的医疗机构。</li>
-</ul>
-<p><strong>产品技术视角</strong>：开源权重不等于开源许可，需检查具体许可证是否允许商用；模型在真实医疗场景的准确性和安全性仍需额外验证。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models">NVIDIA NIM 微服务：开放模型推理吞吐量提升 2 倍</a></p>
-<p><strong>来源</strong>：<a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models">NVIDIA Technical Blog</a> · 2026-12-04</p>
-<!-- published_at: 2026-12-04T17:49:23+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>NVIDIA 声称其 NIM 微服务在 Blackwell 和 Hopper GPU 上，相比默认开源推理引擎，输出 token 吞吐量提高 2 倍。</li>
-<li>通过自动化调优 KV 缓存精度、批处理、CUDA 图大小和投机解码，可在不改变模型权重的条件下降低单位推理成本。</li>
-<li>部署开源大模型的工程团队，尤其是关注 GPU 利用率和成本的基础设施负责人。</li>
-</ul>
-<p><strong>产品技术视角</strong>：2 倍吞吐量为厂商声明，实际效果取决于工作负载和 GPU 配置；建议在自有模型和流量模式上基准测试后再决定迁移。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation">Baseten 完成 30 亿美元估值融资，加速推理基础设施扩张</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation">TechCrunch</a> · 2026-12-03</p>
-<!-- published_at: 2026-12-03T23:49:46+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>推理初创公司 Baseten 完成 30 亿美元估值的 30 亿美元 G 轮融资，由 Sands Capital 和 Altimeter Capital 领投。</li>
-<li>大规模资金注入推理领域，可能加速专用推理硬件和优化技术的市场化，为采用推理服务的团队带来更多选择。</li>
-<li>AI 推理服务用户、基础设施投资者、寻求推理成本优化的企业。</li>
-</ul>
-<p><strong>产品技术视角</strong>：融资估值不代表产品能力，需观察 Baseten 后续在性能、价格和稳定性上的具体表现；供应商锁定风险需评估。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://huggingface.co/blog/qwen4">Hugging Face 发布 Qwen4-35B-A3B：端侧多模态混合专家模型</a></strong> · Hugging Face Blog</p>
-<p>阿里 Qwen 团队发布 Qwen4-35B-A3B，约 35B 总参数、3.8B 活跃参数，原生多模态 MoE 架构，适合端侧部署。</p>
-</li>
-<li>
-<p><strong><a href="https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo">NVIDIA 推出 Alpamayo 2 Edge：2B 参数机器人导航模型</a></strong> · NVIDIA Technical Blog</p>
-<p>Alpamayo 2 Edge 是 2B 参数的视觉-语言-动作模型，从相机观察和自然语言指令预测路径点，在多项导航基准上取得最高成功率。</p>
-</li>
-<li>
-<p><strong><a href="https://openai.com/index/expanding-ai-access-california-government">OpenAI 与加州政府合作，向公务员提供 AI 工具</a></strong> · OpenAI</p>
-<p>加州州政府与 OpenAI 达成全州协议，向州和地方雇员提供 AI 工具，涉及公共部门数据安全和合规部署。</p>
-</li>
-<li>
-<p><strong><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales">Google 提出 Commitment Tuning：无需标注推理过程训练推理模型</a></strong> · Google Research</p>
-<p>Google Research 推出 JQ 损失函数族，在强化学习和监督微调之间插值，减少对人工标注推理链的依赖。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach">DoorDash 系统遭自动化 AI 工具攻击，用户信息泄露</a></strong> · The Verge AI</p>
-<p>DoorDash 披露 11 月网络攻击使用自动化 AI 工具，暴露用户地址和电话号码等联系信息。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress">Automattic 收购 AI 设计工具，强化 WordPress 设计能力</a></strong> · TechCrunch AI</p>
-<p>Automattic 收购 Andy Peatling 的 AI 设计工具 Miles，结合 BuddyPress 经验，可能集成到 WordPress 生态。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：AI 基础设施竞争从模型权重转向运行效率和专用硬件，厂商以性能和成本指标争夺开发者，但实际收益需独立验证。 本期 NVIDIA 宣称 NIM 微服务可提升 2 倍吞吐量，同时推理初创 Baseten 完成 30 亿美元融资，两者均瞄准降低推理成本、提高 GPU 利用率。 开发者面临供应商锁定风险：NIM 优化可能依赖 NVIDIA 生态，Baseten 等专有推理平台可能限制迁移；采用前需明确可移植性。 在自有工作负载上复现 NVIDIA 声称的 2 倍吞吐量，同时评估 Baseten 与开源方案的成本差异和锁定程度。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Google Research、NVIDIA Technical Blog、OpenAI、The Verge AI、Hugging Face Blog、TechCrunch、TechCrunch AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
