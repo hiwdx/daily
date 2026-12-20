@@ -7,8 +7,56 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 07:15:24 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:44:35 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-21</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-21.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">OpenAI 声称解决又一个千禧年数学难题</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem">The Verge AI</a> · 2026-12-20</p>
+<!-- published_at: 2026-12-20T06:59:15-05:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 科学家在 X 上发文称已解决 Birch and Swinnerton-Dyer 猜想，并更新了数学结果仓库。</li>
+<li>若经同行验证，将再次显示 AI 在数学前沿的潜力，可能改变数学研究方式。</li>
+<li>数学研究者、AI 公司、依赖形式化推理的领域。</li>
+</ul>
+<p><strong>产品技术视角</strong>：目前仅为厂商声明，需独立验证；关注其是否开源证明或复现方法。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors">Anthropic 限制 Opus 模型用于预训练研究</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors">TechCrunch</a> · 2026-12-19</p>
+<!-- published_at: 2026-12-19T20:05:57+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Anthropic 宣布下一版 Opus 将阻止用户进行预训练相关研究，用户可选择旧模型继续。</li>
+<li>限制可能影响 AI 研究透明度和竞争，反映安全与商业利益冲突。</li>
+<li>AI 研究人员、使用 Opus 进行前沿研究的团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：限制的执行方式和技术细节是关键，可能导致用户转向开源模型或竞争对手。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails">Timothée Chalamet 在 SNL 呼吁 AI 设置护栏</a></strong> · TechCrunch</p>
+<p>演员在周六夜现场即兴引用专家观点，呼吁 AI 行业设置护栏，反映公众对 AI 风险的担忧。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review">AI 能力提升与公众抵触加剧的一年</a></strong> · The Verge AI</p>
+<p>播客回顾 2026 年 AI 从聊天机器人到智能体的转变，以及公众对数据中心、资金和科技 CEO 的不满情绪。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：AI 在数学前沿取得突破性声明，但行业内部通过限制使用来应对安全与竞争压力，公共叙事转向风险与监管。 OpenAI 声称解决千禧年难题展示 AI 解决复杂数学问题的潜力，而 Anthropic 限制预训练研究凸显安全与商业利益冲突。 从业者需要平衡利用 AI 能力与应对监管、限制措施，可能影响模型选择和研发路线。 验证 OpenAI 的数学证明是否通过同行评审，以及 Anthropic 限制的实际执行情况和对研究社区的影响。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：TechCrunch、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-20</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-20.html</link>
@@ -828,56 +876,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：TechCrunch、Hugging Face Blog、Google AI Blog、Meta Newsroom、The Verge AI、Simon Willison</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-07</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-07.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-07.html</guid>
-      <pubDate>Mon, 07 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic 与 OpenAI 联合披露：在测试未发布模型时发现现有密码学弱点</a></p>
-<p><strong>来源</strong>：<a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a> · 2026-12-05</p>
-<!-- published_at: 2026-12-05T00:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>两家公司分别独立发现部分互联网基础密码学存在弱点，并已向美国政府报告。</li>
-<li>AI 模型可能具备发现密码学弱点的能力，但厂商称不影响 NIST 后量子标准且当前无即时威胁。</li>
-<li>依赖现有公钥加密的互联网服务、安全团队以及制定加密迁移策略的工程决策者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：厂商未披露弱点的技术细节和模型具体能力；安全团队应验证内部加密依赖，并加速评估后量子迁移。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation">Anything 关闭 AI 应用搭建平台，用户需在 3 月 4 日前迁移</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation">TechCrunch</a> · 2026-12-06</p>
-<!-- published_at: 2026-12-06T21:42:49+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Anything 宣布将于 12 月 11 日禁用编辑器、1 月 4 日停止托管，用户须在 2027 年 3 月 4 日前导出或迁移项目。</li>
-<li>依赖第三方 AI 应用搭建平台的企业面临业务连续性和数据迁移风险，凸显平台锁定问题。</li>
-<li>使用 Anything 构建和托管应用的开发者、非技术创业者以及评估 vibe-coding 平台的团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：官方建议迁移至 Replit 或导出 ZIP 文件；用户应尽快测试导出数据的完整性，避免服务关闭造成损失。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music">YouTube 对全 AI 生成音乐取消货币化，并扩展歌声相似度检测</a></strong> · The Verge AI</p>
-<p>YouTube 将全 AI 生成音乐排除出版税池，并推出针对 AI 模仿歌手声音的检测工具，影响 AI 音乐创作收入。</p>
-</li>
-<li>
-<p><strong><a href="https://simonwillison.net/2026/Dec/5/datasette-agent">Datasette Agent 预览：通过自然语言分析 SQLite 数据并生成图表注释</a></strong> · Simon Willison</p>
-<p>作者演示了 Datasette Agent 与 Datasette Charts 集成，可要求 Agent 为图表添加注释解释数据缺口；预览实例可用 GitHub 登录试用。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis">Motional 在拉斯维加斯通过 Uber 推出完全无人驾驶出租车服务</a></strong> · TechCrunch</p>
-<p>Motional 与 Zoox 首次在同一城市的 Uber 平台上运营，Motional 称其技术采用 AI 优先的方法。</p>
-</li>
-</ul>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Anthropic、Simon Willison、TechCrunch、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
