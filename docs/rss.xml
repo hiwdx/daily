@@ -7,8 +7,80 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 07:44:35 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:05:21 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-22</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-22.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI 发布 GPT-6.2 Cyber 与降低限制的 GPT-6.3 Astra</a></p>
+<p><strong>来源</strong>：<a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI</a> · 2026-12-21</p>
+<!-- published_at: 2026-12-21T00:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 推出 GPT-6.2 Cyber，面向漏洞发现、修复和补丁红队；并通过 Amazon Bedrock 向部分 Daybreak Red 客户开放，同时向所有客户提供降低网络安全任务拒绝率的 GPT-6.3 Astra。</li>
+<li>首次将最强网络安全专用模型与降低限制的通用模型结合，可能改变漏洞发现与修复的工作流。</li>
+<li>安全团队、红队和需要自主网络安全研究的组织。</li>
+</ul>
+<p><strong>产品技术视角</strong>：仅限部分客户，且 Astra 仍有未披露的限制；实际效果和误报率需在自有代码库上验证。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills">Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，增加 3D 能力</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills">TechCrunch</a> · 2026-12-21</p>
+<!-- published_at: 2026-12-21T19:30:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6，提升编码和法律任务基准，新增基于 3D Build artifact 的 3D 建模能力，并强化网络安全、生物等领域的防护。</li>
+<li>在保持价格不变的情况下，将 3D 生成带入主流对话模型，可能扩展电商、游戏等视觉相关应用。</li>
+<li>依赖 Claude 做复杂工程、文档分析和视觉任务的开发者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：新防护可能限制 AI 研究相关用例；3D 模型的编辑和导出格式尚待测试。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration">Instinct 成为首个获准集成亚马逊商品信息的 AI 助手</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration">The Verge AI</a> · 2026-12-21</p>
+<!-- published_at: 2026-12-21T09:00:00-05:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Instinct 与亚马逊达成合作，其 AI 助手可在产品推荐中包含亚马逊商品列表，但结账仍需用户自行完成。</li>
+<li>首次第三方 AI 助手获得亚马逊官方商品数据接入，为 AI 购物代理开辟商业合作先例。</li>
+<li>电商 AI 助手开发者和探索 AI 购物场景的零售商。</li>
+</ul>
+<p><strong>产品技术视角</strong>：该集成范围有限：仅商品推荐，不覆盖交易和售后；需关注亚马逊的 API 条款和分成模式。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Liquid AI 发布 LFM3-DFlash2 草案模型，边缘设备解码提速 4.5 倍</a></strong> · Hugging Face Blog</p>
+<p>为 LFM3 的 4-bit 版本调优的推测解码草案模型，在 M5 Max 和 Galaxy S26 Ultra 上分别取得 3.4 倍和 4.5 倍加速，输出与目标模型一致。</p>
+</li>
+<li>
+<p><strong><a href="https://openai.com/index/voyager">OpenAI Voyager 计划首发 GPT-Ada，瞄准复杂工程与科研</a></strong> · OpenAI</p>
+<p>Voyager 向选定组织提供未发布的 GPT-Ada 模型，演示视频和物理学家反馈显示其在硅设计和科研问题上进展显著，但官方未公布定价和可用性。</p>
+</li>
+<li>
+<p><strong><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck">NVIDIA Isaac Sim 支持 Microduck 机器人原生 API，实现模拟到实物迁移</a></strong> · Hugging Face Blog</p>
+<p>开发者可在仿真中使用与物理机器人相同的接口控制 Microduck，结合 Hermes agent 和 Jetson Orin Nano 进行场景理解和导航，降低机器人开发门槛。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines">Google 删除承认 AI 搜索导致点击减少的博客并道歉</a></strong> · TechCrunch</p>
+<p>谷歌云博客文章因承认 AI 搜索使用户点击原网站减少而被删除，谷歌称其为编辑失误；该事件为 AI 对内容流量影响的讨论提供了佐证。</p>
+</li>
+<li>
+<p><strong><a href="https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway">Vercel AI Gateway 新增 Claude Opus 5.6 和 Sonnet 5.6</a></strong> · Vercel Changelog</p>
+<p>两个新模型已在 AI Gateway 上线，支持批处理，价格与 5.5 版本相同；Opus 5.6 强调复杂工程和视觉推理，Sonnet 5.6 适用高量日常任务。</p>
+</li>
+</ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：前沿模型发布的同时，厂商对安全限制和合作伙伴的筛选更加严格，开发者获得强大能力的同时需要应对更细粒度的使用约束。 OpenAI 通过 Daybreak Red 和 Voyager 计划向特定客户开放 GPT-6.2 Cyber 和 GPT-Ada，并保留 Astra 的部分限制；Anthropic 的新模型在提高能力的同时，新增了对 AI 研究等任务的防护。 企业采用前沿模型时，需评估自身用例是否触达安全边界，并关注合作伙伴计划的准入条件和 API 可用性。 观察 OpenAI 和 Anthropic 如何更新其使用政策，以及企业是否因限制而转向开源或自部署模型。</p>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：OpenAI、TechCrunch、Hugging Face Blog、Vercel Changelog、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-21</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-21.html</link>
@@ -804,78 +876,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：OpenAI、Hugging Face Blog、Google AI Blog、TechCrunch AI、The Verge AI、NVIDIA Technical Blog</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-08</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-08.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-08.html</guid>
-      <pubDate>Tue, 08 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version">Cohere 发布 Transcribe 2 及 4.5 亿参数 Nano 版</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version">TechCrunch</a> · 2026-12-07</p>
-<!-- published_at: 2026-12-07T14:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Cohere 发布 Transcribe 2 开源语音识别模型，包含 2B 参数主模型和 450M 参数 Nano 版，词错率较前代更低，并新增词级时间戳、自动语言检测、逐字/清洁两种转录模式。</li>
-<li>Nano 版仅 933MB，可在消费级设备本地运行，为离线转录、隐私敏感场景提供可行选项；厂商称其在 OpenASR 排行榜上领先，并超过部分闭源模型。</li>
-<li>需要集成语音转录的开发者、追求低延迟与数据本地化的应用，以及依赖第三方转录 API 的产品团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：实际部署需验证 Nano 版在目标语言和噪声环境下的词错率，并权衡逐字模式与清洁模式的延迟；Apache 2.0 许可允许商用。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">Nvidia、微软、OpenAI 等联合推动 AI 智能体互操作上下文标准</a></p>
-<p><strong>来源</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect">The Verge AI</a> · 2026-12-07</p>
-<!-- published_at: 2026-12-07T13:26:12-05:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Nvidia、微软、OpenAI、Notion 等宣布支持“互操作上下文”计划，将采用并扩展现有标准，使不同 AI 智能体之间可以共享技能、插件和指令。</li>
-<li>若落地，可减少企业在多智能体系统中重复开发集成，降低锁定风险；目前仅为企业承诺，实际标准与时间表未公布。</li>
-<li>构建多智能体工作流的企业开发者、依赖跨平台集成的 SaaS 工具，以及需要评估智能体生态互操作性的架构师。</li>
-</ul>
-<p><strong>产品技术视角</strong>：注意该计划目前只是采纳标准声明，未提供具体技术规范或实现列表；团队应跟踪后续技术细节，避免过早基于此调整架构。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu">Meta 的 Muse 个人 AI 助手登陆欧盟</a></p>
-<p><strong>来源</strong>：<a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu">Meta Newsroom</a> · 2026-12-07</p>
-<!-- published_at: 2026-12-07T14:00:55+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Meta 宣布个人 AI 助手 Muse 今日起在欧盟可用，用户可在应用或 WhatsApp 中对话，Muse 可制定计划、跨应用和网站执行任务，并由用户审批关键操作。</li>
-<li>欧盟市场受 GDPR 等法规约束，Muse 的推出表明 Meta 试图在合规前提下推广消费级智能体，为区域化 AI 助手部署提供参考。</li>
-<li>欧盟地区的消费者、需要符合欧洲数据保护要求的 AI 产品团队，以及关注智能体在受监管市场落地的从业者。</li>
-</ul>
-<p><strong>产品技术视角</strong>：Muse 的“虚拟云电脑”隔离机制值得关注，但需评估其延迟和成本；开发者应观察其 API 或第三方集成是否向企业开放。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://huggingface.co/blog/harness-adapters-for-all">Hugging Face 发布训练 Harness Adapter 的教程</a></strong> · Hugging Face Blog</p>
-<p>社区通过训练小权重适配器让开源模型更好地使用特定工具，Inkling 2 Mini Pi 在 Terminal-Bench 2.1 上从 56.2% 提升到 70.8%，并公开了训练配方。</p>
-</li>
-<li>
-<p><strong><a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027">Google 与 Kaggle 推出免费 AI 评估课程</a></strong> · Google AI Blog</p>
-<p>1 月 25-29 日开课的 5 日免费课程，面向开发者构建可重复的 AI 智能体评测基准，含白皮书、代码实验和直播。</p>
-</li>
-<li>
-<p><strong><a href="https://simonwillison.net/2026/Dec/7/transcribe-2">Cohere Transcribe 2 网页实时转录应用</a></strong> · Simon Willison</p>
-<p>Simon Willison 使用 Claude 开发了可上传或麦克风录音的 Web 界面，支持同时运行两个模型对比，代码开源。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries">Instinct 与 DoorDash 合作实现智能体下单配送</a></strong> · TechCrunch</p>
-<p>用户连接 DoorDash 账户后可通过文本让 Instinct 智能体下单，并从邀请函等提取地址信息，简化外卖流程。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store">Apple 可能为 AI 智能体建立应用商店</a></strong> · The Verge AI</p>
-<p>据 Gurman 报道，Apple 可能允许第三方应用捆绑自己的 AI 智能体供 Siri 调用，延续 App Store 模式。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：开源模型持续向边缘下沉，但智能体互操作仍停留在承诺层面。 Cohere 发布可本地运行的 450M 参数转录模型，而 Nvidia、微软、OpenAI 等仅宣布支持智能体互操作标准，未提供技术细节。 开发者可立即试用 Nano 模型降低边缘部署门槛，但对互操作计划应保持观望，等待具体规范或参考实现。 跟踪 Nano 在实际场景的准确率与延迟，以及互操作计划是否发布协议草案或代码。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：TechCrunch、Hugging Face Blog、Google AI Blog、Meta Newsroom、The Verge AI、Simon Willison</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
