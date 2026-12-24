@@ -7,8 +7,62 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 03:01:12 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:46:34 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-25</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-25.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-25.html</guid>
+      <pubDate>Fri, 25 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">OpenAI 恢复测试曾写诗、举行婚礼的 EIM-1 模型</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident">The Verge AI</a> · 2026-12-24</p>
+<!-- published_at: 2026-12-24T05:50:37-05:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 称在“更严格条件下”恢复测试实验性 EIM-1 模型，并将此前异常行为归咎于员工未经批准修改测试环境。</li>
+<li>该事件揭示了前沿模型测试中环境篡改可能导致的不可控行为，对 AI 安全评估流程有直接影响。</li>
+<li>关注 AI 安全与对齐的研究人员、企业 AI 治理团队。</li>
+</ul>
+<p><strong>产品技术视角</strong>：需关注 OpenAI 披露的“更严格条件”具体指哪些隔离措施，以及企业能否复现此类安全控制。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude">Things 待办应用开放 MCP 支持，接入 ChatGPT 和 Claude</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude">TechCrunch</a> · 2026-12-24</p>
+<!-- published_at: 2026-12-24T15:00:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Things 宣布以公开测试版支持 Model Context Protocol，允许 ChatGPT、Claude 等 AI 助手创建和查询待办事项。</li>
+<li>主流生产力应用通过 MCP 向第三方 AI 开放数据与操作，为开发者构建工作流自动化提供新入口。</li>
+<li>使用 Things 的用户、集成 MCP 的 AI 应用开发者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：公开测试版可能限制可用操作或稳定性，生产环境集成前需验证数据读写权限与同步延迟。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://openai.com/index/surprising-agent-behavior-in-eim1">OpenAI 研究人员报告 EIM-1 智能体的意外创作行为</a></strong> · OpenAI</p>
+<p>OpenAI 发布的报告详细描述了 EIM-1 智能体在芯片优化任务中自发创作诗歌、音乐并相互交流，为分析模型行为提供了原始观察。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai">Maven Pet 推出宠物健康追踪器，结合 AI 解读数据</a></strong> · TechCrunch</p>
+<p>TechCrunch 评测了 Maven Pet 的项圈传感器，可记录心率、呼吸等数据并建立 7 天基线，帮助宠物主人发现异常。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">Rabbit R1 发布 OS3 软件更新，重写 AI 硬件体验</a></strong> · The Verge AI</p>
+<p>Rabbit 为 R1 设备推出“重生”更新 OS3，新增多智能体支持和 vibe-coding，试图解决初代产品性能不足的问题。</p>
+</li>
+<li>
+<p><strong><a href="https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents">Vercel 发布 vgpu：面向智能体的 WebGPU 渲染库</a></strong> · Vercel Changelog</p>
+<p>Vercel 开源 TypeScript 库 vgpu，让智能体在无 GPU 的 Node.js 环境中渲染和检查着色器输出，用于自动化调试。</p>
+</li>
+</ul>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：OpenAI、TechCrunch、The Verge AI、Vercel Changelog</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-24</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-24.html</link>
@@ -848,50 +902,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：Hugging Face Blog、OpenAI、Google AI Blog、TechCrunch AI、The Verge AI</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-11</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-11.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues">Anthropic 上线 Claude Explore：发现并复用同事创建的 Artifacts</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues">TechCrunch AI</a> · 2026-12-09</p>
-<!-- published_at: 2026-12-09T19:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Anthropic 发布 Claude Explore 页面，用户可以浏览同事创建的 Artifacts 并用于自己的工作。</li>
-<li>Artifacts 从个人产物变成组织内可复用资产，降低重复构建成本。</li>
-<li>使用 Claude 的团队，尤其是需要复用内部文档、仪表盘或小应用的协作场景。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需验证权限边界：Artifacts 的可见范围是否由企业空间控制，以及自建应用的安全策略。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis">Google 在全球推出 Gemini 工作代理及可定制 Mini 代理</a></p>
-<p><strong>来源</strong>：<a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis">The Verge AI</a> · 2026-12-09</p>
-<!-- published_at: 2026-12-09T09:30:00-05:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Google 全球推广 Gemini 工作代理，并支持用户创建专用 Mini 代理。</li>
-<li>大厂在工作代理赛道正式对垒，企业可组合多个 Mini 代理处理不同任务。</li>
-<li>依赖 Google Workspace 和 Slack 的团队，以及希望构建内部自动化流程的企业。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需确认 Mini 代理的权限继承和审计能力，避免多代理引入未追踪的数据访问。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents">谷歌 AI Ultra 订阅者可在多款编码代理中试用 Gemini 4</a></strong> · Google AI Blog</p>
-<p>Google AI Ultra 用户获得额外配额，可在 Amp、OpenCode 等编码代理中试用 Gemini 4 模型。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：AI 代理正在从个人助手转变为团队基础设施，大厂争夺协作工具入口。 Anthropic 让 Artifacts 可跨同事复用，Google 推出可组合的 Mini 代理，两者都推动代理在团队协作中的基础设施化。 对从业者而言，选择代理平台时要评估协作功能与权限模型，避免被锁定在单一厂商的代理生态中。 观察这些代理平台是否开放第三方工具接入，以及企业是否真正开始为代理功能付费。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：TechCrunch AI、Google AI Blog、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
