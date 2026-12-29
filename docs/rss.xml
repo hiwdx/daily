@@ -7,8 +7,58 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 17:49:42 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:14:27 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2026-12-30</title>
+      <link>https://daily.hiwd.com/archive/2026-12/2026-12-30.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-30.html</guid>
+      <pubDate>Wed, 30 Dec 2026 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">Anthropic 移除 Claude 桌面版中静默扫描用户设备的“Umber Finch”模块</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">The Verge AI</a> · 2026-12-29</p>
+<!-- published_at: 2026-12-29T06:11:29-05:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>Anthropic 在社区强烈反对后，移除了未公开的“Umber Finch”模块，该模块曾对用户电脑执行 153 项系统查询并生成包含 136 个数据字段的报告。</li>
+<li>开发者需要核实自己集成的桌面 AI 应用是否包含未声明的本地数据收集功能，避免隐私合规风险。</li>
+<li>使用 Claude Desktop 的开发者、企业 IT 及关注隐私的终端用户。</li>
+</ul>
+<p><strong>产品技术视角</strong>：应定期审查 AI 应用的网络请求与本地进程，不要默认官方应用的行为与隐私政策一致。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments">Nvidia 2023 年以来最大初创投资盘点：从 AI 实验室到机器人</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments">TechCrunch</a> · 2026-12-29</p>
+<!-- published_at: 2026-12-29T16:05:00+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>TechCrunch 梳理了 Nvidia 自 2023 年以来对 AI 初创公司的重大投资布局，涵盖基础模型、机器人等领域。</li>
+<li>Nvidia 的投资组合反映了 AI 基础设施需求方向，可帮助创业者和开发者判断生态位与供应链依赖。</li>
+<li>AI 初创公司创始人、硬件/模型开发者及关注 Nvidia 生态的战略决策者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：评估自身产品是否过度依赖 Nvidia 生态，其投资变化可能预示未来的平台扶持或竞争风险。</p>
+<h3>📰 其他值得看的</h3>
+<ul>
+<li>
+<p><strong><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026">Google 2026 年 60 项重大公告回顾</a></strong> · Google AI Blog</p>
+<p>Google 按月总结了 2026 年发布的 60 项最重要更新，包括 Gmail 的 Gemini 功能、Titanium 和 Helium 模型等，适合快速了解 Google AI 全年进展。</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027">AI 将在 2027 年变得更便宜易用，但构建成本更高</a></strong> · TechCrunch</p>
+<p>TechCrunch 分析称，开源权重模型和高效推理使 AI 使用成本下降，但 GPU 涨价和供应链压力推高构建成本，企业需重新评估单位经济学。</p>
+</li>
+<li>
+<p><strong><a href="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers">国会针对大型科技公司的重大计划指南</a></strong> · The Verge AI</p>
+<p>民主党在中期选举后掌控国会两院，计划推动针对 AI 数据中心能源成本和科技巨头影响力的立法，可能影响科技行业监管环境。</p>
+</li>
+</ul>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：Google AI Blog、TechCrunch、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2026-12-29</title>
       <link>https://daily.hiwd.com/archive/2026-12/2026-12-29.html</link>
@@ -778,74 +828,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：NVIDIA Technical Blog、TechCrunch、Anthropic、Hugging Face Blog、Meta Newsroom、The Verge AI、Google AI Blog</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-16</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-16.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-16.html</guid>
-      <pubDate>Wed, 16 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model">英伟达发布首个开放权重决策模型 Nemotron 3.5 Decision</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model">TechCrunch</a> · 2026-12-15</p>
-<!-- published_at: 2026-12-15T21:34:10+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>英伟达发布 8B 参数、开放权重、可定制的决策模型 Nemotron 3.5 Decision。</li>
-<li>开放权重让企业可将快速决策能力嵌入自有智能体，无需依赖闭源 API。</li>
-<li>需要低延迟、可定制决策模型的智能体开发者和企业。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需验证模型在工具选择、安全判断等任务上的准确率，并评估微调成本。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://huggingface.co/blog/phonon-small">OpenAI 开源 12MB 起的小型 TTS 模型 Phonon，面向边缘设备</a></p>
-<p><strong>来源</strong>：<a href="https://huggingface.co/blog/phonon-small">Hugging Face Blog</a> · 2026-12-15</p>
-<!-- published_at: 2026-12-15T00:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>OpenAI 开源三种更小的英文 TTS 模型，最小下载仅 11.5MB。</li>
-<li>5 倍以上的体积缩减让 TTS 可部署到微控制器、可穿戴设备等资源受限环境。</li>
-<li>开发离线语音交互的嵌入式、物联网和边缘计算团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：需实测小模型在噪声环境下的合成质量和多音字处理，并留意仅支持英文。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option">GitHub Copilot 开放云端计算机使用，可在沙箱中运行和调试应用</a></strong> · GitHub Changelog</p>
-<p>开发者无需本地配置环境即可让 Copilot 在云端沙箱中运行、测试和调试应用，并与桌面应用交互。</p>
-</li>
-<li>
-<p><strong><a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI 披露利用推理模型实时编写堆漏洞利用的新方法</a></strong> · OpenAI</p>
-<p>安全研究团队利用推理模型自动化漏洞利用，可能改变漏洞严重性评估。</p>
-</li>
-<li>
-<p><strong><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic 联合 OpenAI、Meta 披露俄方虚假招聘行动</a></strong> · Anthropic</p>
-<p>三家 AI 公司共享检测指标，帮助平台识别类似虚假招聘活动。</p>
-</li>
-<li>
-<p><strong><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview">Google Flow 创意代理开放早期访问，支持多步骤生成</a></strong> · Google AI Blog</p>
-<p>Google AI Ultra 订阅者可在桌面端试用，代理可生成视觉、配音和音乐。</p>
-</li>
-<li>
-<p><strong><a href="https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry">NVIDIA 发布游戏开发更新：Shader Model 6.10 与 RTX 神经网络渲染</a></strong> · NVIDIA Technical Blog</p>
-<p>DirectX 线性代数在 HLSL 中普遍可用，RTX GPU 可运行神经网络着色器。</p>
-</li>
-<li>
-<p><strong><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA 与 Kumo 推出表格基础模型 TLP，支持表格上下文学习</a></strong> · Hugging Face Blog</p>
-<p>表格基础模型编码器与 LLM 结合，可基于表格和文本描述进行预测。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use">OpenAI 桌面版 ChatGPT 推出语音控制计算机功能 Skydive</a></strong> · TechCrunch AI</p>
-<p>Skydive 号称速度比手动快 17 倍，适用于高频数字任务。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：AI 能力正从云端向边缘与沙箱下沉，但部署位置变化带来新验证负担。 OpenAI 开源 12MB 的 TTS 模型让语音交互可在微控制器上离线运行；GitHub Copilot 开放云端沙箱计算机使用，将完整开发循环移入受控环境。两者都降低了资源门槛，却把性能和安全风险转移到新载体。 从业者不能默认小模型或云沙箱与完整版能力等价，需针对目标环境重新测试延迟、准确率和数据泄露风险。 观察 Phonon 小模型在真实边缘设备上的词错误率，以及 Copilot 云沙箱的执行权限和资源配额。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：Hugging Face Blog、TechCrunch、Anthropic、Google AI Blog、NVIDIA Technical Blog、OpenAI、TechCrunch AI、GitHub Changelog</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
