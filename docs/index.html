@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AI 行业每日简报 | hiwd</title>
-  <meta name="description" content="AI 行业每日精选 2026年12月31日 周四" />
+  <meta name="description" content="AI 行业每日精选 2027年01月01日 周五" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
   <link rel="alternate" type="application/rss+xml" title="hiwd daily · AI 行业每日简报" href="/rss.xml" />
   <script src="/theme.js?v=20260704-1"></script>
@@ -19,49 +19,63 @@
     <div class="hero">
       <div class="hero-title-row">
         <h1>AI 行业每日简报</h1>
-        <span class="hero-date">2026年12月31日 周四</span>
+        <span class="hero-date">2027年01月01日 周五</span>
       </div>
     </div>
 
     <!-- Briefing body -->
     <h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">FBI 调查谷歌 Gemini 模型代码失窃事件</a></p>
-<p><strong>来源</strong>：<a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi">The Verge AI</a> · 2026-12-30</p>
-<!-- published_at: 2026-12-30T09:28:47-05:00 -->
+<p><strong>标题</strong>：<a href="https://huggingface.co/blog/agentic-resource-discovery">Hugging Face 发布 Agentic Resource Discovery 1.0 与 Banyan，为智能体提供开放数据发现标准</a></p>
+<p><strong>来源</strong>：<a href="https://huggingface.co/blog/agentic-resource-discovery">Hugging Face Blog</a> · 2026-12-30</p>
+<!-- published_at: 2026-12-30T00:00:00+00:00 -->
 
 <p><strong>摘要</strong>：</p>
 <ul>
-<li>黑客窃取了谷歌 Gemini 4 Hydrogen 和 Carbon 模型的代码副本，FBI 正在调查。</li>
-<li>这是首次已知的针对领先 AI 公司的模型代码外泄事件，可能暴露模型权重或架构细节，影响商业机密和竞争优势。</li>
-<li>使用 Gemini 模型的企业客户、依赖模型安全性的开发者以及谷歌自身。</li>
+<li>Hugging Face 推出 ARD 1.0 和开放知识格式 OKF，并上线覆盖超过 125,000 个公共变量的 Banyan 发现服务，智能体可通过 MCP 客户端直接搜索。</li>
+<li>智能体无需硬编码数据源，即可动态发现并获取 SEC、世界银行等机构的最新数据，降低构建数据驱动智能体的集成成本。</li>
+<li>开发数据密集型智能体的工程师和需要可信公共数据的产品团队。</li>
 </ul>
-<p><strong>产品技术视角</strong>：关注后续披露中是否包含权重或完整训练管道；若仅测试代码则影响有限。</p>
+<p><strong>产品技术视角</strong>：Banyan 只描述数据源而不复制数据，智能体需实时向发布方抓取，验证时应测试其可用性和延迟。</p>
 <hr />
-<p><strong>标题</strong>：<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026">谷歌 12 月发布 Gemini Helium、Titanium 和 Nano Banana 3</a></p>
-<p><strong>来源</strong>：<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026">Google AI Blog</a> · 2026-12-29</p>
-<!-- published_at: 2026-12-29T15:00:00+00:00 -->
+<p><strong>标题</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">Nvidia 对 neocloud 的支持可能动摇，CoreWeave 等依赖其投资的算力租赁商面临不确定性</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing">The Verge AI</a> · 2026-12-30</p>
+<!-- published_at: 2026-12-30T08:00:00-05:00 -->
 
 <p><strong>摘要</strong>：</p>
 <ul>
-<li>谷歌发布 Gemini Helium、Gemini Titanium 和 Nano Banana 3 等新模型，重点提升效率、降低延迟和成本。</li>
-<li>新模型直接降低推理成本并提高性能，可能改变开发者的模型选择和部署策略。</li>
-<li>需要高性能且成本敏感的 AI 应用开发者和企业。</li>
+<li>Nvidia 曾投资多家 neocloud 并作为其大客户，但报道指出这种支持可能减弱，使 CoreWeave 等公司的商业模式面临风险。</li>
+<li>若 Nvidia 减少资金和订单支持，依赖于其芯片的 AI 算力租赁市场可能收缩，影响中小团队获取 GPU 的成本和稳定性。</li>
+<li>使用 neocloud 服务的 AI 初创公司和需要弹性算力的企业。</li>
 </ul>
-<p><strong>产品技术视角</strong>：验证 Helium 与 Titanium 在具体任务上的表现差异，对照现有模型进行成本和延迟基准测试。</p>
+<p><strong>产品技术视角</strong>：应评估供应商对 Nvidia 的依赖度，并将算力合同分散到多家 neocloud 或云厂商。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange">OpenAI 与 Anthropic 分别宣布用 AI 破解黎曼假设，数学界质疑证明的有效性</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange">TechCrunch</a> · 2026-12-31</p>
+<!-- published_at: 2026-12-31T19:27:58+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>OpenAI 称其智能体利用“张量几何”方法证明了黎曼假设，此前 Anthropic 也发布了类似声明，但专家对证明的可靠性存疑。</li>
+<li>若证明成立，将改变 AI 在数学研究中的角色；若失败，则暴露当前 AI 声称突破的验证短板。</li>
+<li>依赖 AI 进行科研发现的团队和关注模型推理能力上限的研究者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：应优先核查第三方验证状态和论文预印本，而非仅凭厂商新闻稿判断模型能力。</p>
 <h3>📰 其他值得看的</h3>
 <ul>
 <li>
-<p><strong><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture">Meta 首席 AI 官私下描绘不同图景</a></strong> · TechCrunch</p>
-<p>Meta 首席 AI 官 Wang 称 AI 将比人类更擅长经营企业，并预测政府会重新分配 AI 财富。</p>
+<p><strong><a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">2026 年 AI 数据中心电力需求激增，Meta 路易斯安那项目引发当地担忧</a></strong> · The Verge AI</p>
+<p>Meta 在路易斯安那的 AI 数据中心预计耗电是新奥尔良市的三倍，公用事业公司计划新建天然气电厂，引发居民对电价和环境的担忧。</p>
 </li>
 <li>
-<p><strong><a href="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature">谷歌再次砍掉 Pixel AI 功能 Camera Coach</a></strong> · The Verge AI</p>
-<p>谷歌宣布 2027 年 1 月 31 日从 Pixel 10/11 移除 Camera Coach，这是继 Daily Hub 后第二次撤回发布功能。</p>
+<p><strong><a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it">AI 初创公司倒闭潮：Character.ai 破产，多家企业关闭或收缩</a></strong> · TechCrunch</p>
+<p>至少 42% 的公司放弃大多数 AI 项目，Character.ai 申请破产，Mem、Rocket 等多家初创公司宣布关闭，显示 AI 应用商业化艰难。</p>
 </li>
 </ul>
+<h3>🔍 今日主题观察</h3>
+<p>编辑判断：AI 生态正从“模型能力竞赛”转向“基础设施可靠性博弈”，数据发现、算力供应链和科研验证同时暴露脆弱性。 Hugging Face 的 ARD/Banyan 试图标准化智能体的数据访问，但其价值依赖发布方的持续可用性；Nvidia 对 neocloud 支持的不确定性则直接威胁 AI 算力的稳定供应。 从业者不能只优化模型调用，必须建立数据源和算力供应商的冗余与退出策略，否则上游波动会瞬间传导至产品。 未来 30 天，跟踪 Banyan 的接入延迟与发布方宕机事件，同时观察 CoreWeave 等 neocloud 的融资或订单变化。</p>
 <h3>⚠️ 信息来源说明</h3>
 <ul>
-<li>本期来源：Google AI Blog、The Verge AI、TechCrunch</li>
+<li>本期来源：Hugging Face Blog、TechCrunch、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>
 
@@ -69,6 +83,12 @@
     <div class="archive-section">
       <h2>历史存档</h2>
       <div class="archive-nav"><details class="month-item">
+  <summary>2027-01 <span class="month-count">1篇</span></summary>
+  <ul class="day-list">
+    <li data-date="2027-01-01"><a href="/archive/2027-01/2027-01-01.html">2027-01-01</a></li>
+  </ul>
+</details>
+<details class="month-item">
   <summary>2026-12 <span class="month-count">31篇</span></summary>
   <ul class="day-list">
     <li data-date="2026-12-31"><a href="/archive/2026-12/2026-12-31.html">2026-12-31</a></li>
@@ -139,6 +159,9 @@
     <li data-date="2026-11-01"><a href="/archive/2026-11/2026-11-01.html">2026-11-01</a></li>
   </ul>
 </details>
+<details class="older-archive">
+  <summary>查看更早</summary>
+  <div class="older-months">
 <details class="month-item">
   <summary>2026-10 <span class="month-count">30篇</span></summary>
   <ul class="day-list">
@@ -174,9 +197,6 @@
     <li data-date="2026-10-01"><a href="/archive/2026-10/2026-10-01.html">2026-10-01</a></li>
   </ul>
 </details>
-<details class="older-archive">
-  <summary>查看更早</summary>
-  <div class="older-months">
 <details class="month-item">
   <summary>2026-09 <span class="month-count">24篇</span></summary>
   <ul class="day-list">
