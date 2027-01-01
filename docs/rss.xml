@@ -7,8 +7,44 @@
     <description>AI 行业每日精选</description>
     <language>zh-CN</language>
     <copyright>© 2026 hiwd · All rights reserved. https://hiwd.com/</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 04:56:16 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:21:05 +0800</lastBuildDate>
     <atom:link href="https://daily.hiwd.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI 行业每日简报 · 2027-01-02</title>
+      <link>https://daily.hiwd.com/archive/2027-01/2027-01-02.html</link>
+      <guid isPermaLink="true">https://daily.hiwd.com/archive/2027-01/2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 23:59:00 +0800</pubDate>
+      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
+<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027">FAA 获得航空 AI 公司 ASI 最高 10% 认股权证</a></p>
+<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027">TechCrunch</a> · 2027-01-01</p>
+<!-- published_at: 2027-01-01T00:27:13+00:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>FAA 宣布获得 Air Space Intelligence（ASI）最高 10% 的认股权证，无需预付费用，且不强制行权。</li>
+<li>政府以认股权证形式换取 AI 空管软件的未来股权，为初创公司提供非稀释性背书，同时让公众分享潜在增值。</li>
+<li>与政府合作或寻求监管背书的 AI 初创公司及其投资者。</li>
+</ul>
+<p><strong>产品技术视角</strong>：此类协议可能影响公司估值和融资条款，需评估认股权证对未来股权结构的潜在稀释。</p>
+<hr />
+<p><strong>标题</strong>：<a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027">美国多州 2027 年新科技法律生效</a></p>
+<p><strong>来源</strong>：<a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027">The Verge AI</a> · 2027-01-01</p>
+<!-- published_at: 2027-01-01T08:00:00-05:00 -->
+
+<p><strong>摘要</strong>：</p>
+<ul>
+<li>加州、纽约等多个州从 2027 年 1 月 1 日起施行新规，限制儿童算法推送、要求前沿 AI 公司透明披露、管理 AI 聊天机器人与儿童互动。</li>
+<li>企业需立即调整产品以满足州级合规要求，否则面临处罚；跨州运营将面临碎片化规则。</li>
+<li>面向美国用户的社交平台、AI 模型开发商和聊天机器人服务商。</li>
+</ul>
+<p><strong>产品技术视角</strong>：合规改造需尽快启动，尤其关注算法可解释性和儿童保护功能，避免匆忙上线导致成本超支。</p>
+<h3>📰 其他值得看的</h3>
+<h3>⚠️ 信息来源说明</h3>
+<ul>
+<li>本期来源：TechCrunch、The Verge AI</li>
+<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
+</ul>]]></description>
+    </item>
     <item>
       <title>AI 行业每日简报 · 2027-01-01</title>
       <link>https://daily.hiwd.com/archive/2027-01/2027-01-01.html</link>
@@ -730,66 +766,6 @@
 <h3>⚠️ 信息来源说明</h3>
 <ul>
 <li>本期来源：OpenAI、Anthropic、Hugging Face Blog、Google AI Blog、Meta Newsroom、NVIDIA Technical Blog、Vercel Changelog、Google Research、GitHub Changelog</li>
-<li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
-</ul>]]></description>
-    </item>
-    <item>
-      <title>AI 行业每日简报 · 2026-12-19</title>
-      <link>https://daily.hiwd.com/archive/2026-12/2026-12-19.html</link>
-      <guid isPermaLink="true">https://daily.hiwd.com/archive/2026-12/2026-12-19.html</guid>
-      <pubDate>Sat, 19 Dec 2026 23:59:00 +0800</pubDate>
-      <description><![CDATA[<h3>🎯 今日 Top 3</h3>
-<p><strong>标题</strong>：<a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI 发布 GPT-Live-1.2，支持全双工视频</a></p>
-<p><strong>来源</strong>：<a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI</a> · 2026-12-18</p>
-<!-- published_at: 2026-12-18T08:00:00+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>OpenAI 推出 GPT-Live-1.2，语音模型能同时听、说、看视频。</li>
-<li>全双工视频能力使开发者能构建更自然的实时多模态交互应用。</li>
-<li>需要实时语音和视频交互的开发者与产品团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：应评估模型在真实网络条件下的延迟与打断处理，而非仅看演示。</p>
-<hr />
-<p><strong>标题</strong>：<a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it">Thinking Machines 实时 AI 模型进入有限预览</a></p>
-<p><strong>来源</strong>：<a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it">TechCrunch</a> · 2026-12-18</p>
-<!-- published_at: 2026-12-18T01:32:25+00:00 -->
-
-<p><strong>摘要</strong>：</p>
-<ul>
-<li>Thinking Machines Lab 在美国推出免费网页演示 Inkling Interaction，支持语音、视频和屏幕共享。</li>
-<li>实时多模态模型竞争加剧，开发者可提前评估新选项。</li>
-<li>关注语音、视频交互模型的开发者和产品团队。</li>
-</ul>
-<p><strong>产品技术视角</strong>：预览范围有限，需测试模型可用性和配额限制。</p>
-<h3>📰 其他值得看的</h3>
-<ul>
-<li>
-<p><strong><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">利用 NVIDIA Nemotron 3.5 Transcribe 优化阿拉伯语 ASR</a></strong> · Hugging Face Blog</p>
-<p>NVIDIA 在 SADA 测试集上发现阿拉伯语指令相比英语指令可将 WER 降低 19.9%，提示语言选择影响 ASR 效果。</p>
-</li>
-<li>
-<p><strong><a href="https://www.anthropic.com/conjectures">Anthropic 推出 Claude Conjectures，共享生物学候选发现</a></strong> · Anthropic</p>
-<p>Anthropic 分享数百个由 Claude 智能体分析基因组数据得出的候选发现，并开放给科学家验证。</p>
-</li>
-<li>
-<p><strong><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app">Google Finance 应用登陆 iOS</a></strong> · Google AI Blog</p>
-<p>Google Finance 在 iOS 上线，提供实时市场数据和自定义关注列表。</p>
-</li>
-<li>
-<p><strong><a href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing">Transluce 报告称前沿实验室未对安全评估者开放聊天机器人访问</a></strong> · TechCrunch AI</p>
-<p>Transluce 指出外部评估者难以获取 AI 聊天机器人进行心理健康影响测试。</p>
-</li>
-<li>
-<p><strong><a href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses">Anthropic 提供 1 亿美元资助科学家验证 Claude 猜想</a></strong> · The Verge AI</p>
-<p>Anthropic 设立 1 亿美元项目，鼓励科学家验证 Claude 提出的生物学假说。</p>
-</li>
-</ul>
-<h3>🔍 今日主题观察</h3>
-<p>编辑判断：多模态实时模型密集发布，但“能用”和“可靠”之间存在巨大鸿沟，开发者需要亲自验证边界。 GPT-Live-1.2 宣称原生全双工视频，是重榜模型发布；Thinking Machines 的实时模型仅有限预览，展示能力但未全面开放。 产品团队不能仅根据发布会决定采用，需在真实场景中评估延迟、打断和隐私风险。 未来两周内，开发者社区对 GPT-Live-1.2 的延迟、多模态切换和 API 定价反馈。</p>
-<h3>⚠️ 信息来源说明</h3>
-<ul>
-<li>本期来源：OpenAI、Anthropic、TechCrunch、Hugging Face Blog、Google AI Blog、TechCrunch AI、The Verge AI</li>
 <li>日期与链接来自公开订阅源；效果与性能结论保留原文归属，点评为编辑判断。</li>
 </ul>]]></description>
     </item>
